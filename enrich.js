@@ -65,6 +65,7 @@ const OVERRIDES = {
   "movie|the vvaan: force of the forest|2026": "tt34498564", // Cinemeta/IMDb spell it "Forrest" (double r)
   "movie|the vvaan|2026": "tt34498564", // short-name entry in other-baseline.json, same film
   "movie|aadarsha kutumbam house no: 47 - ak47|": "tt30768979", // Cinemeta spells it "AK 47" (with a space)
+  "movie|ishaara – a campus beats movie|": "tt52595852", // Cinemeta/IMDb spell it "Ishaara: A Campus Beats Movie" (colon, not en-dash)
 };
 
 async function enrichOne(t) {

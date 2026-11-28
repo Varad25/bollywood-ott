@@ -4954,6 +4954,15 @@
   "videos": []
  },
  "movie|ishaara – a campus beats movie|": {
-  "imdbId": null
+  "imdbId": "tt52595852",
+  "poster": "https://live.metahub.space/poster/small/tt52595852/img",
+  "background": "https://live.metahub.space/background/medium/tt52595852/img",
+  "imdbRating": null,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "runtime": "120 min",
+  "videos": []
  }
 }
