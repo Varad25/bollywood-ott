@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Discover new Indian movies and series on your favorite OTT platforms. Add Access Bollywood to Stremio in one click.">
+  <meta name="description" content="Discover new Indian movies and series on your favorite OTT platforms. Add Access Bollywood to Stremio or Nuvio in one click.">
   <meta name="theme-color" content="#10101a">
   <title>Access Bollywood — Discover your next watch</title>
   <style>
@@ -69,12 +69,12 @@
       <section class="hero" aria-labelledby="hero-title">
         <p class="eyebrow">Indian cinema. Fresh discoveries.</p>
         <h1 id="hero-title">Your next watch,<br><span>already on your radar.</span></h1>
-        <p class="intro">Find new Indian movies and series across OTT platforms, all in your Stremio library. Hindi-first discoveries, without the endless app-hopping.</p>
+        <p class="intro">Find new Indian movies and series across OTT platforms, all in your Stremio or Nuvio library. Hindi-first discoveries, without the endless app-hopping.</p>
         <div class="actions">
           <a class="button primary" id="install-app" href="stremio://varad25.github.io/bollywood-ott/manifest.json">Install in Stremio</a>
           <a class="button" id="install-web" href="https://web.stremio.com/#/addons?addon=https%3A%2F%2Fvarad25.github.io%2Fbollywood-ott%2Fmanifest.json">Open in Stremio Web</a>
         </div>
-        <p class="note">Free catalog addon. No configuration required. Confirm installation in Stremio.</p>
+        <p class="note">Free catalog addon for Stremio and Nuvio. No configuration required. Confirm installation in your app.</p>
         <ul class="platforms" aria-label="Covered platforms">
           <li>Netflix</li><li>Amazon Prime</li><li>Hulu</li><li>Zee5</li><li>SonyLIV</li><li>JioHotstar &amp; more</li>
         </ul>
@@ -83,7 +83,7 @@
         <article class="card">
           <span class="number" aria-hidden="true">01 / DISCOVER</span>
           <h3>Movies &amp; series, together</h3>
-          <p>New-title catalogs bring Indian movies and series into Stremio, with posters and IMDb-matched details where available.</p>
+          <p>New-title catalogs bring Indian movies and series into Stremio and Nuvio, with posters and IMDb-matched details where available.</p>
         </article>
         <article class="card">
           <span class="number" aria-hidden="true">02 / STAY CURRENT</span>
@@ -98,7 +98,7 @@
       </section>
       <section class="install" aria-labelledby="install-title">
         <h2 id="install-title">Prefer to install manually?</h2>
-        <p>If the install button doesn't open your Stremio app, use the manifest URL below.</p>
+        <p>The same manifest URL works in both apps. If the install button doesn't open your Stremio app, use the URL below.</p>
         <label class="url-label" for="manifest-url">Addon manifest URL</label>
         <div class="copy-row">
           <input id="manifest-url" type="url" readonly value="https://varad25.github.io/bollywood-ott/manifest.json" spellcheck="false">
@@ -107,14 +107,15 @@
         <p id="copy-status" role="status" aria-live="polite"></p>
         <ol>
           <li>Copy the manifest URL above.</li>
-          <li>Open <strong>Stremio &rarr; Add-ons</strong> and paste it into the addon URL/search box.</li>
-          <li>Select <strong>Install</strong>, then find Access Bollywood in your movie and series catalogs.</li>
+          <li>In <strong>Stremio</strong>: open <strong>Add-ons</strong> and paste it into the addon URL/search box, then select <strong>Install</strong>.</li>
+          <li>In <strong>Nuvio</strong>: open the <strong>Add-ons</strong> section, paste the same URL, and add the addon.</li>
+          <li>Find Access Bollywood in your movie and series catalogs.</li>
         </ol>
         <a id="manifest-link" href="manifest.json">View addon manifest</a>
       </section>
     </main>
     <footer>
-      <p>Independent community addon. Not affiliated with Stremio or the listed platforms.</p>
+      <p>Independent community addon. Not affiliated with Stremio, Nuvio or the listed platforms.</p>
       <a href="https://github.com/Varad25/bollywood-ott/issues">Report an issue</a>
     </footer>
   </div>
@@ -133,7 +134,7 @@
       const status = document.getElementById("copy-status");
       try {
         await navigator.clipboard.writeText(manifestUrl);
-        status.textContent = "Copied! Paste the URL into Stremio Add-ons.";
+        status.textContent = "Copied! Paste the URL into Stremio or Nuvio Add-ons.";
       } catch (error) {
         urlInput.focus();
         urlInput.select();
