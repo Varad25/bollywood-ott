@@ -4964,5 +4964,292 @@
   ],
   "runtime": "120 min",
   "videos": []
+ },
+ "series|panchayat|": {
+  "imdbId": "tt12004706",
+  "poster": "https://images.metahub.space/poster/small/tt12004706/img",
+  "background": "https://images.metahub.space/background/medium/tt12004706/img",
+  "imdbRating": "9.0",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "runtime": "36 min",
+  "videos": [
+   {
+    "id": "tt12004706:1:1",
+    "season": 1,
+    "episode": 1
+   },
+   {
+    "id": "tt12004706:1:2",
+    "season": 1,
+    "episode": 2
+   },
+   {
+    "id": "tt12004706:1:3",
+    "season": 1,
+    "episode": 3
+   },
+   {
+    "id": "tt12004706:1:4",
+    "season": 1,
+    "episode": 4
+   },
+   {
+    "id": "tt12004706:1:5",
+    "season": 1,
+    "episode": 5
+   },
+   {
+    "id": "tt12004706:1:6",
+    "season": 1,
+    "episode": 6
+   },
+   {
+    "id": "tt12004706:1:7",
+    "season": 1,
+    "episode": 7
+   },
+   {
+    "id": "tt12004706:1:8",
+    "season": 1,
+    "episode": 8
+   },
+   {
+    "id": "tt12004706:2:1",
+    "season": 2,
+    "episode": 1
+   },
+   {
+    "id": "tt12004706:2:2",
+    "season": 2,
+    "episode": 2
+   },
+   {
+    "id": "tt12004706:2:3",
+    "season": 2,
+    "episode": 3
+   },
+   {
+    "id": "tt12004706:2:4",
+    "season": 2,
+    "episode": 4
+   },
+   {
+    "id": "tt12004706:2:5",
+    "season": 2,
+    "episode": 5
+   },
+   {
+    "id": "tt12004706:2:6",
+    "season": 2,
+    "episode": 6
+   },
+   {
+    "id": "tt12004706:2:7",
+    "season": 2,
+    "episode": 7
+   },
+   {
+    "id": "tt12004706:2:8",
+    "season": 2,
+    "episode": 8
+   },
+   {
+    "id": "tt12004706:3:1",
+    "season": 3,
+    "episode": 1
+   },
+   {
+    "id": "tt12004706:3:2",
+    "season": 3,
+    "episode": 2
+   },
+   {
+    "id": "tt12004706:3:3",
+    "season": 3,
+    "episode": 3
+   },
+   {
+    "id": "tt12004706:3:4",
+    "season": 3,
+    "episode": 4
+   },
+   {
+    "id": "tt12004706:3:5",
+    "season": 3,
+    "episode": 5
+   },
+   {
+    "id": "tt12004706:3:6",
+    "season": 3,
+    "episode": 6
+   },
+   {
+    "id": "tt12004706:3:7",
+    "season": 3,
+    "episode": 7
+   },
+   {
+    "id": "tt12004706:3:8",
+    "season": 3,
+    "episode": 8
+   },
+   {
+    "id": "tt12004706:4:1",
+    "season": 4,
+    "episode": 1
+   },
+   {
+    "id": "tt12004706:4:2",
+    "season": 4,
+    "episode": 2
+   },
+   {
+    "id": "tt12004706:4:3",
+    "season": 4,
+    "episode": 3
+   },
+   {
+    "id": "tt12004706:4:4",
+    "season": 4,
+    "episode": 4
+   },
+   {
+    "id": "tt12004706:4:5",
+    "season": 4,
+    "episode": 5
+   },
+   {
+    "id": "tt12004706:4:6",
+    "season": 4,
+    "episode": 6
+   },
+   {
+    "id": "tt12004706:4:7",
+    "season": 4,
+    "episode": 7
+   },
+   {
+    "id": "tt12004706:4:8",
+    "season": 4,
+    "episode": 8
+   },
+   {
+    "id": "tt12004706:5:1",
+    "season": 5,
+    "episode": 1
+   },
+   {
+    "id": "tt12004706:5:2",
+    "season": 5,
+    "episode": 2
+   },
+   {
+    "id": "tt12004706:5:3",
+    "season": 5,
+    "episode": 3
+   },
+   {
+    "id": "tt12004706:5:4",
+    "season": 5,
+    "episode": 4
+   },
+   {
+    "id": "tt12004706:5:5",
+    "season": 5,
+    "episode": 5
+   },
+   {
+    "id": "tt12004706:5:6",
+    "season": 5,
+    "episode": 6
+   },
+   {
+    "id": "tt12004706:5:7",
+    "season": 5,
+    "episode": 7
+   },
+   {
+    "id": "tt12004706:5:8",
+    "season": 5,
+    "episode": 8
+   }
+  ]
+ },
+ "series|o saathi re|": {
+  "imdbId": "tt35933285",
+  "poster": "https://live.metahub.space/poster/small/tt35933285/img",
+  "background": "https://live.metahub.space/background/medium/tt35933285/img",
+  "imdbRating": null,
+  "genres": [
+   "Drama"
+  ],
+  "runtime": null,
+  "videos": [
+   {
+    "id": "tt35933285:1:1",
+    "season": 1,
+    "episode": 1
+   }
+  ]
+ },
+ "movie|scene|": {
+  "imdbId": "tt38192494",
+  "poster": "https://images.metahub.space/poster/small/tt38192494/img",
+  "background": "https://images.metahub.space/background/medium/tt38192494/img",
+  "imdbRating": null,
+  "genres": [
+   "Action",
+   "Comedy",
+   "Crime"
+  ],
+  "runtime": "149 min",
+  "videos": []
+ },
+ "movie|sarvagunn sampann|": {
+  "imdbId": null
+ },
+ "movie|dalimb|": {
+  "imdbId": "tt40415766",
+  "poster": "https://live.metahub.space/poster/small/tt40415766/img",
+  "background": "https://live.metahub.space/background/medium/tt40415766/img",
+  "imdbRating": null,
+  "genres": [
+   "Drama"
+  ],
+  "runtime": null,
+  "videos": []
+ },
+ "movie|desu7|": {
+  "imdbId": null
+ },
+ "movie|ādarsha kutumbam house no. 47 – ak47|2026": {
+  "imdbId": null
+ },
+ "movie|drishyam: the conclusion|2026": {
+  "imdbId": "tt27050858",
+  "poster": "https://images.metahub.space/poster/small/tt27050858/img",
+  "background": "https://images.metahub.space/background/medium/tt27050858/img",
+  "imdbRating": null,
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mystery"
+  ],
+  "runtime": "148 min",
+  "videos": []
+ },
+ "movie|hanuman ansh|2026": {
+  "imdbId": "tt39390582",
+  "poster": "https://images.metahub.space/poster/small/tt39390582/img",
+  "background": "https://images.metahub.space/background/medium/tt39390582/img",
+  "imdbRating": null,
+  "genres": [
+   "Biography"
+  ],
+  "runtime": "150 min",
+  "videos": []
  }
 }
