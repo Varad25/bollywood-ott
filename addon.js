@@ -72,6 +72,7 @@ function parseRawTitle(raw, platformName, extra = {}) {
     seasonNote,
     platform: platformName,
     alertDate: extra.alertDate || null,
+    releaseDate: extra.releaseDate || null,
     listUpdated: extra.listUpdated || null,
     raw: String(raw).trim(),
   };
@@ -174,7 +175,7 @@ function loadPlatformData() {
 function loadAlerts() {
   try {
     const raw = JSON.parse(fs.readFileSync(path.join(DIR, "titles.json"), "utf8"));
-    return raw.map((r) => parseRawTitle(r.title, r.platform, { alertDate: r.alertDate }));
+    return raw.map((r) => parseRawTitle(r.title, r.platform, { alertDate: r.alertDate, releaseDate: r.releaseDate }));
   } catch (_) {
     return [];
   }
@@ -219,6 +220,23 @@ const catalogBlocked = (t) => CATALOG_BLOCKLIST.some((re) => re.test(t.name));
 // a title that gains an IMDb match in a later build re-enters the
 // catalog automatically.
 const hasImdbId = (t) => !!enrichOf(t);
+
+// Poster-required (user request, 2026-11-30): a title appears only when
+// its poster art actually exists — no poster URL, or a URL the image CDN
+// 404s, keeps it out (blank tiles are useless in Discover). enrich.js
+// verifies every poster at build time and records posterOk in the cache.
+// The underlying data is untouched: when a poster appears upstream, the
+// next build brings the title back automatically.
+const hasPoster = (t) => {
+  const e = enrichOf(t);
+  return !!(e && e.poster && e.posterOk !== false);
+};
+
+// Released-only (user request, 2026-11-30): alerted titles with a known
+// future OTT release date stay out of the catalog until that date, then
+// enter automatically on the first build on/after release day.
+const releasedOnly = (t) =>
+  !t.releaseDate || t.releaseDate <= new Date().toISOString().slice(0, 10);
 
 function buildCatalogs() {
   // One catalog only (user request, 2026-11-06): alerted titles merged with
@@ -265,6 +283,9 @@ function catalogMetas(catalogId, type, search) {
   }
   // IMDb-only: drop every title enrichment could not match to an IMDb ID.
   titles = titles.filter(hasImdbId);
+  // Poster-required and released-only (user requests, 2026-11-30).
+  titles = titles.filter(hasPoster);
+  titles = titles.filter(releasedOnly);
   if (search) {
     const q = search.toLowerCase();
     titles = titles.filter((t) => t.name.toLowerCase().includes(q));

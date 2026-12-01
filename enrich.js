@@ -140,4 +140,36 @@ async function enrichOne(t) {
   }
   fs.writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 1));
   console.log(`Enrichment: ${matched} matched, ${missed} unmatched, ${skipped} cached (${titles.length} titles)`);
+
+  // Poster liveness (user request, 2026-11-30): the catalog drops titles
+  // whose poster doesn't actually load. Metahub 307-redirects missing
+  // posters to a 404 on its live host; a missing poster URL is dead too.
+  // Only a definitive 404 (or no URL) marks a poster dead — a network
+  // error keeps the title. Checked fresh on every build, so a title
+  // whose poster appears upstream re-enters the catalog automatically.
+  const withImdb = Object.keys(cache).filter((k) => cache[k] && cache[k].imdbId);
+  let posterDead = 0;
+  for (let i = 0; i < withImdb.length; i += 10) {
+    await Promise.all(withImdb.slice(i, i + 10).map(async (key) => {
+      const e = cache[key];
+      if (!e.poster) {
+        e.posterOk = false;
+        posterDead++;
+        console.log(`  🖼✗ ${key} — no poster`);
+        return;
+      }
+      try {
+        const r = await fetch(e.poster, { method: "HEAD", headers: { "User-Agent": "access-bollywood-addon/1.2" } });
+        e.posterOk = r.status !== 404;
+      } catch (_) {
+        e.posterOk = true;
+      }
+      if (!e.posterOk) {
+        posterDead++;
+        console.log(`  🖼✗ ${key} — poster 404`);
+      }
+    }));
+  }
+  fs.writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 1));
+  console.log(`Poster check: ${posterDead} dead posters across ${withImdb.length} matched titles`);
 })().catch((e) => { console.error("enrich failed:", e); process.exit(1); });

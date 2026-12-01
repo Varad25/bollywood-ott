@@ -282,31 +282,37 @@
   {
     "title": "Panchayat, Season 5",
     "platform": "Amazon Prime",
-    "alertDate": "2026-11-30"
+    "alertDate": "2026-11-30",
+    "releaseDate": "2026-12-03"
   },
   {
     "title": "O Saathi Re, Season 1",
     "platform": "Netflix",
-    "alertDate": "2026-11-30"
+    "alertDate": "2026-11-30",
+    "releaseDate": "2026-12-04"
   },
   {
     "title": "Scene",
     "platform": "Netflix",
-    "alertDate": "2026-11-30"
+    "alertDate": "2026-11-30",
+    "releaseDate": "2026-12-04"
   },
   {
     "title": "Sarvagunn Sampann",
     "platform": "Zee5",
-    "alertDate": "2026-11-30"
+    "alertDate": "2026-11-30",
+    "releaseDate": "2026-12-04"
   },
   {
     "title": "Dalimb",
     "platform": "Zee5",
-    "alertDate": "2026-11-30"
+    "alertDate": "2026-11-30",
+    "releaseDate": "2026-12-04"
   },
   {
     "title": "DeSu7",
     "platform": "SonyLIV",
-    "alertDate": "2026-11-30"
+    "alertDate": "2026-11-30",
+    "releaseDate": "2026-12-04"
   }
 ]

@@ -10,7 +10,8 @@
    "Family"
   ],
   "runtime": "159 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|dhindora|2021": {
   "imdbId": "tt14650074",
@@ -63,7 +64,8 @@
     "season": 1,
     "episode": 8
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|akka|2026": {
   "imdbId": "tt29625288",
@@ -81,7 +83,8 @@
     "season": 1,
     "episode": 1
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|how to ruin diwali|2026": {
   "imdbId": "tt45859537",
@@ -98,7 +101,8 @@
     "season": 1,
     "episode": 1
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|meethe mein kya hai|2026": {
   "imdbId": "tt39536070",
@@ -111,7 +115,8 @@
    "Drama"
   ],
   "runtime": "119 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|mirzapur: the movie|2026": {
   "imdbId": "tt34339725",
@@ -120,7 +125,8 @@
   "imdbRating": null,
   "genres": [],
   "runtime": "197 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|love always|2026": {
   "imdbId": "tt47743462",
@@ -134,7 +140,8 @@
     "id": "tt47743462:1:1",
     "season": 1
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|raanjhanaa|2013": {
   "imdbId": "tt2359810",
@@ -146,7 +153,8 @@
    "Romance"
   ],
   "runtime": "140 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|rockstar|2011": {
   "imdbId": "tt1839596",
@@ -159,7 +167,8 @@
    "Romance"
   ],
   "runtime": "159 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|dilwali diwali|2026": {
   "imdbId": "tt50107649",
@@ -170,7 +179,8 @@
    "Comedy"
   ],
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|last man in tower|2026": {
   "imdbId": "tt36267730",
@@ -181,7 +191,8 @@
    "Drama"
   ],
   "runtime": "97 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|avarachan & sons|2026": {
   "imdbId": "tt34792531",
@@ -192,7 +203,8 @@
    "Drama"
   ],
   "runtime": "150 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|don't trouble the trouble|2026": {
   "imdbId": "tt31841170",
@@ -205,7 +217,8 @@
    "Action"
   ],
   "runtime": "156 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|sigma|2026": {
   "imdbId": "tt39239754",
@@ -218,7 +231,8 @@
    "Drama"
   ],
   "runtime": "145 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|sub-inspector yugandhar|2026": {
   "imdbId": null
@@ -232,7 +246,8 @@
    "Thriller"
   ],
   "runtime": "124 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|dhoomakethu|2026": {
   "imdbId": "tt38990864",
@@ -241,7 +256,8 @@
   "imdbRating": null,
   "genres": [],
   "runtime": "122 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|dorothy|2026": {
   "imdbId": "tt38915678",
@@ -254,7 +270,8 @@
    "Drama"
   ],
   "runtime": "146 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|the paradise|2026": {
   "imdbId": "tt31969655",
@@ -267,7 +284,8 @@
    "Drama"
   ],
   "runtime": "170 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|matargashti|2026": {
   "imdbId": "tt49702110",
@@ -304,7 +322,8 @@
     "season": 1,
     "episode": 5
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|baar baar dekho|2016": {
   "imdbId": "tt5197544",
@@ -317,7 +336,8 @@
    "Drama"
   ],
   "runtime": "141 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|english vinglish|2012": {
   "imdbId": "tt2181931",
@@ -330,7 +350,8 @@
    "Family"
   ],
   "runtime": "134 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|gold|2018": {
   "imdbId": "tt6173990",
@@ -343,7 +364,8 @@
    "Sport"
   ],
   "runtime": "170 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|gully boy|2019": {
   "imdbId": "tt2395469",
@@ -356,7 +378,8 @@
    "Romance"
   ],
   "runtime": "156 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|salaam-e-ishq|2006": {
   "imdbId": "tt0485272",
@@ -369,7 +392,8 @@
    "Musical"
   ],
   "runtime": "216 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|sampurna|2023": {
   "imdbId": "tt21332558",
@@ -441,7 +465,8 @@
     "season": 2,
     "episode": 6
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|enna vilai|2026": {
   "imdbId": "tt33095205",
@@ -453,7 +478,8 @@
    "Thriller"
   ],
   "runtime": "141 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|sumukhi suresh: hoemonal|2026": {
   "imdbId": "tt14179106",
@@ -464,7 +490,8 @@
    "Comedy"
   ],
   "runtime": "73 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|reporting live|2026": {
   "imdbId": "tt47657999",
@@ -476,7 +503,8 @@
    "Thriller"
   ],
   "runtime": "116 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|least eligible bachelor|2026": {
   "imdbId": "tt48242205",
@@ -519,7 +547,8 @@
     "season": 1,
     "episode": 6
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|pradhama drishtiya kuttakkar|2026": {
   "imdbId": "tt38265603",
@@ -532,7 +561,8 @@
    "Thriller"
   ],
   "runtime": "161 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|epic|2026": {
   "imdbId": null
@@ -548,7 +578,8 @@
    "Sport"
   ],
   "runtime": "153 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|fukrey returns|2017": {
   "imdbId": "tt6712014",
@@ -559,7 +590,8 @@
    "Comedy"
   ],
   "runtime": "135 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|housefull|2010": {
   "imdbId": "tt1573072",
@@ -572,7 +604,8 @@
    "Romance"
   ],
   "runtime": "135 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|housefull 3|2016": {
   "imdbId": "tt4559046",
@@ -585,7 +618,8 @@
    "Romance"
   ],
   "runtime": "140 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|tanu weds manu|2011": {
   "imdbId": "tt1694542",
@@ -598,7 +632,8 @@
    "Romance"
   ],
   "runtime": "119 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|tanu weds manu returns|2015": {
   "imdbId": "tt2140465",
@@ -611,7 +646,8 @@
    "Romance"
   ],
   "runtime": "128 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|comrade kalyan|2026": {
   "imdbId": "tt32089596",
@@ -624,7 +660,8 @@
    "Drama"
   ],
   "runtime": "145 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|chaar yaar|2026": {
   "imdbId": "tt40856820",
@@ -676,7 +713,8 @@
     "season": 1,
     "episode": 8
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|lenin pandiyan|2026": {
   "imdbId": "tt38916037",
@@ -689,7 +727,8 @@
    "Romance"
   ],
   "runtime": "131 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|awarapan 2|2026": {
   "imdbId": "tt36300841",
@@ -702,7 +741,8 @@
    "Romance"
   ],
   "runtime": "142 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|mahendragiri vaaraahi|2026": {
   "imdbId": null
@@ -803,7 +843,8 @@
     "season": 2,
     "episode": 8
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|sardar 2|2026": {
   "imdbId": "tt28541577",
@@ -812,7 +853,8 @@
   "imdbRating": null,
   "genres": [],
   "runtime": "179 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|don't be shy|2026": {
   "imdbId": "tt39528902",
@@ -824,7 +866,8 @@
    "Comedy"
   ],
   "runtime": "149 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|ramba oorvasi menaka|2026": {
   "imdbId": "tt43134711",
@@ -836,7 +879,8 @@
    "Drama"
   ],
   "runtime": "144 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|varam|2026": {
   "imdbId": "tt39216437",
@@ -880,7 +924,8 @@
     "season": 1,
     "episode": 6
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|kappi squad|2026": {
   "imdbId": "tt43596903",
@@ -933,7 +978,8 @@
     "season": 1,
     "episode": 8
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|bb bakshi|2026": {
   "imdbId": null
@@ -958,7 +1004,8 @@
    "Action"
   ],
   "runtime": "144 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|pooja meri jaan|2026": {
   "imdbId": "tt21378820",
@@ -971,7 +1018,8 @@
    "Romance"
   ],
   "runtime": "118 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|jan neta, aka \"jana nayagan\"|2026": {
   "imdbId": null
@@ -996,7 +1044,8 @@
    "Romance"
   ],
   "runtime": "155 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|chhota bheem|2026": {
   "imdbId": "tt4570986",
@@ -1415,7 +1464,8 @@
     "season": 3,
     "episode": 32
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|chhota bheem: damyaan and co.|2026": {
   "imdbId": null
@@ -1447,7 +1497,8 @@
     "id": "tt5914206:1:9",
     "season": 1
    }
-  ]
+  ],
+  "posterOk": false
  },
  "series|madam inspector|2026": {
   "imdbId": null
@@ -1770,7 +1821,8 @@
     "season": 7,
     "episode": 8
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|koffee with karan|2026": {
   "imdbId": "tt0445883",
@@ -2643,7 +2695,8 @@
     "season": 9,
     "episode": 5
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|marathi medium|2026": {
   "imdbId": "tt43331359",
@@ -2652,7 +2705,8 @@
   "imdbRating": null,
   "genres": null,
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": false
  },
  "series|ashirbad|2026": {
   "imdbId": null
@@ -2667,7 +2721,8 @@
   "imdbRating": "6.8",
   "genres": [],
   "runtime": "125 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|all pass|2026": {
   "imdbId": "tt39089210",
@@ -2679,7 +2734,8 @@
    "Drama"
   ],
   "runtime": "124 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|i'm game|2026": {
   "imdbId": "tt34284946",
@@ -2688,7 +2744,8 @@
   "imdbRating": null,
   "genres": [],
   "runtime": "173 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|meesaya murukku 2|2026": {
   "imdbId": "tt38097205",
@@ -2701,7 +2758,8 @@
    "Drama"
   ],
   "runtime": "138 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|nooru kodi vaanavil|2026": {
   "imdbId": "tt18933846",
@@ -2712,7 +2770,8 @@
    "Romance"
   ],
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|the grand master|2026": {
   "imdbId": "tt46023905",
@@ -2721,7 +2780,8 @@
   "imdbRating": "10",
   "genres": null,
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": false
  },
  "movie|akka|2026": {
   "imdbId": null
@@ -2744,7 +2804,8 @@
    "Fantasy"
   ],
   "runtime": "131 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|jennifer|2026": {
   "imdbId": null
@@ -2765,7 +2826,8 @@
    "Drama"
   ],
   "runtime": "138 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|aasha|2026": {
   "imdbId": "tt37894980",
@@ -2774,7 +2836,8 @@
   "imdbRating": null,
   "genres": [],
   "runtime": "127 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|oru anweshanathinte thudakkam|2026": {
   "imdbId": null
@@ -2789,7 +2852,8 @@
    "Thriller"
   ],
   "runtime": "137 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|eyes|2026": {
   "imdbId": "tt48461761",
@@ -2838,7 +2902,8 @@
     "season": 1,
     "episode": 7
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|khalifa|2026": {
   "imdbId": "tt22797990",
@@ -2851,7 +2916,8 @@
    "Thriller"
   ],
   "runtime": "159 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|video|2026": {
   "imdbId": "tt36984281",
@@ -2862,7 +2928,8 @@
    "Horror"
   ],
   "runtime": "122 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|oxytoxin|2026": {
   "imdbId": "tt39044730",
@@ -2924,7 +2991,8 @@
     "season": 1,
     "episode": 10
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|motu patlu & the mystery of nagmani|2026": {
   "imdbId": null
@@ -2979,7 +3047,8 @@
     "season": 4,
     "episode": 1
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|haiwaan|2026": {
   "imdbId": "tt32378175",
@@ -2991,7 +3060,8 @@
    "Thriller"
   ],
   "runtime": "164 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|icu|2026": {
   "imdbId": null
@@ -3006,7 +3076,8 @@
    "Crime"
   ],
   "runtime": "135 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|baapya|2026": {
   "imdbId": "tt40667368",
@@ -3018,7 +3089,8 @@
    "Drama"
   ],
   "runtime": "147 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|heart of the beast|2026": {
   "imdbId": "tt7526136",
@@ -3031,7 +3103,8 @@
    "Drama"
   ],
   "runtime": "101 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|forgotten island|2026": {
   "imdbId": "tt36583977",
@@ -3044,7 +3117,8 @@
    "Adventure"
   ],
   "runtime": "109 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|possible love|2026": {
   "imdbId": "tt37803364",
@@ -3056,7 +3130,8 @@
    "Romance"
   ],
   "runtime": "165 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|devils' crest|2026": {
   "imdbId": "tt41054228",
@@ -3074,7 +3149,8 @@
     "season": 1,
     "episode": 1
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|campus drivers|2026": {
   "imdbId": "tt39943756",
@@ -3117,7 +3193,8 @@
     "season": 1,
     "episode": 6
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|unprotected: murder in galicia|2026": {
   "imdbId": "tt48500521",
@@ -3129,7 +3206,8 @@
    "Documentary"
   ],
   "runtime": "80 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|dot to dot: will i be single forever?|2026": {
   "imdbId": null
@@ -3143,7 +3221,8 @@
    "Comedy"
   ],
   "runtime": "150 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|black doves|2026": {
   "imdbId": "tt27995113",
@@ -3217,7 +3296,8 @@
     "season": 2,
     "episode": 6
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|sweetpea|2026": {
   "imdbId": "tt11218290",
@@ -3291,7 +3371,8 @@
     "season": 2,
     "episode": 6
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|one year to live, buy a man|2026": {
   "imdbId": "tt39400541",
@@ -3304,7 +3385,8 @@
    "Romance"
   ],
   "runtime": "109 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|overacting|2026": {
   "imdbId": "tt39750664",
@@ -3316,7 +3398,8 @@
    "Comedy"
   ],
   "runtime": "116 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|high end: the watch theft ring|2026": {
   "imdbId": "tt49813394",
@@ -3325,7 +3408,8 @@
   "imdbRating": null,
   "genres": [],
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|under siege|2026": {
   "imdbId": "tt37762350",
@@ -3343,7 +3427,8 @@
     "season": 1,
     "episode": 1
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|blind game|2026": {
   "imdbId": "tt26242352",
@@ -3352,7 +3437,8 @@
   "imdbRating": null,
   "genres": [],
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|a dog's perfect christmas|2026": {
   "imdbId": "tt38515310",
@@ -3363,7 +3449,8 @@
    "Drama"
   ],
   "runtime": "99 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|taken: natalee holloway|2026": {
   "imdbId": "tt43681696",
@@ -3391,7 +3478,8 @@
     "season": 1,
     "episode": 3
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|the greatest|2026": {
   "imdbId": "tt15715850",
@@ -3445,7 +3533,8 @@
     "season": 1,
     "episode": 8
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|the mongoose|2026": {
   "imdbId": "tt13611778",
@@ -3457,7 +3546,8 @@
    "Thriller"
   ],
   "runtime": "99 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|seks, zweet en tranen|2026": {
   "imdbId": null
@@ -3512,7 +3602,8 @@
     "season": 1,
     "episode": 8
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|ninho: fame ain't worth it|2026": {
   "imdbId": "tt49895708",
@@ -3521,7 +3612,8 @@
   "imdbRating": null,
   "genres": [],
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|cerita lila|2026": {
   "imdbId": "tt39400218",
@@ -3532,7 +3624,8 @@
    "Horror"
   ],
   "runtime": "106 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|anakapalli|2026": {
   "imdbId": "tt41221277",
@@ -3545,7 +3638,8 @@
    "Romance"
   ],
   "runtime": "153 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|bass x machina|2026": {
   "imdbId": "tt39957390",
@@ -3589,7 +3683,8 @@
     "season": 1,
     "episode": 6
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|mike tyson: return of the mike|2026": {
   "imdbId": "tt46068179",
@@ -3600,7 +3695,8 @@
    "Comedy"
   ],
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|the fall and rise of reggie dinkins|2026": {
   "imdbId": "tt36153709",
@@ -3678,7 +3774,8 @@
     "season": 2,
     "episode": 3
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|st. denis medical|2026": {
   "imdbId": "tt21433690",
@@ -3885,7 +3982,8 @@
     "season": 3,
     "episode": 3
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|minions & monsters|2026": {
   "imdbId": "tt32890033",
@@ -3898,7 +3996,8 @@
    "Comedy"
   ],
   "runtime": "90 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|the pelican brief|1993": {
   "imdbId": "tt0107798",
@@ -3911,7 +4010,8 @@
    "Mystery"
   ],
   "runtime": "141 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|kidnapped in her own home: the martha carelli story|2026": {
   "imdbId": "tt39182249",
@@ -3924,7 +4024,8 @@
    "TV Movie"
   ],
   "runtime": "87 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|heartbeat|2026": {
   "imdbId": null
@@ -3940,7 +4041,8 @@
    "Drama"
   ],
   "runtime": "145 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|attarintiki daredi|2013": {
   "imdbId": "tt3042926",
@@ -3953,7 +4055,8 @@
    "Drama"
   ],
   "runtime": "169 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|seethamma vakitlo sirimalle chettu|2013": {
   "imdbId": null
@@ -3970,7 +4073,8 @@
    "Action"
   ],
   "runtime": "138 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|dongala muta|2011": {
   "imdbId": null
@@ -3986,7 +4090,8 @@
    "Romance"
   ],
   "runtime": "145 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|kushi|2001": {
   "imdbId": "tt0361818",
@@ -3999,7 +4104,8 @@
    "Romance"
   ],
   "runtime": "178 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|namo venkatesa|2010": {
   "imdbId": "tt1582560",
@@ -4012,7 +4118,8 @@
    "Crime"
   ],
   "runtime": "145 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|ramayya vasthavayya|2013": {
   "imdbId": null
@@ -4027,7 +4134,8 @@
    "Comedy"
   ],
   "runtime": "171 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|sahasam swasaga sagipo|2016": {
   "imdbId": null
@@ -4041,7 +4149,8 @@
    "Drama"
   ],
   "runtime": "142 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|sindhooram|1997": {
   "imdbId": "tt1885372",
@@ -4054,7 +4163,8 @@
    "Romance"
   ],
   "runtime": "150 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|thammudu|1999": {
   "imdbId": "tt0240084",
@@ -4067,7 +4177,8 @@
    "Sport"
   ],
   "runtime": "160 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|yevadu|2014": {
   "imdbId": "tt2211173",
@@ -4079,7 +4190,8 @@
    "Thriller"
   ],
   "runtime": "166 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|yogi|2007": {
   "imdbId": "tt0887793",
@@ -4091,7 +4203,8 @@
    "Drama"
   ],
   "runtime": "155 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|yuddham sharanam|2017": {
   "imdbId": "tt6644636",
@@ -4103,7 +4216,8 @@
    "Thriller"
   ],
   "runtime": "141 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|portrait of many faces|": {
   "imdbId": "tt39387410",
@@ -4114,7 +4228,8 @@
    "Documentary"
   ],
   "runtime": "80 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|daayra|": {
   "imdbId": "tt32634611",
@@ -4126,7 +4241,8 @@
    "Drama"
   ],
   "runtime": "141 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|student of the year: after dark|": {
   "imdbId": null
@@ -4142,7 +4258,8 @@
    "Crime"
   ],
   "runtime": "163 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|rock on 2|2016": {
   "imdbId": "tt2137241",
@@ -4151,7 +4268,8 @@
   "imdbRating": null,
   "genres": null,
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|pushpaka vimanam|": {
   "imdbId": "tt50089775",
@@ -4160,7 +4278,8 @@
   "imdbRating": null,
   "genres": null,
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|jailer 2 (*2026/tamil*)|": {
   "imdbId": null
@@ -4221,7 +4340,8 @@
     "season": 1,
     "episode": 8
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|lenin pandiyan (*2026/tamil*)|": {
   "imdbId": null,
@@ -4250,7 +4370,8 @@
   "imdbRating": null,
   "genres": null,
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|jailer 2|2026": {
   "imdbId": "tt33318732",
@@ -4263,7 +4384,8 @@
    "Crime"
   ],
   "runtime": "163 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|sardaarji 3|": {
   "imdbId": "tt33022037",
@@ -4276,7 +4398,8 @@
    "Horror"
   ],
   "runtime": "133 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|ranabaali|": {
   "imdbId": "tt32324552",
@@ -4289,7 +4412,8 @@
    "Drama"
   ],
   "runtime": "179 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|parivarik manuranjan|": {
   "imdbId": "tt37200939",
@@ -4301,7 +4425,8 @@
    "Comedy"
   ],
   "runtime": "114 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|daayra|2026": {
   "imdbId": "tt32634611",
@@ -4313,7 +4438,8 @@
    "Drama"
   ],
   "runtime": "141 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|ranabaali|2026": {
   "imdbId": "tt32324552",
@@ -4326,7 +4452,8 @@
    "Drama"
   ],
   "runtime": "179 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|chhota bheem: dragons, demons and ghosts|2026": {
   "imdbId": null
@@ -4354,7 +4481,8 @@
    "Thriller"
   ],
   "runtime": "158 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|vibe|2026": {
   "imdbId": "tt40856286",
@@ -4367,7 +4495,8 @@
    "Thriller"
   ],
   "runtime": "145 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|prem keetanu|2026": {
   "imdbId": "tt44090550",
@@ -4379,7 +4508,8 @@
    "Romance"
   ],
   "runtime": "142 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|ghamela|2026": {
   "imdbId": null
@@ -4464,7 +4594,8 @@
     "season": 2,
     "episode": 1
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|dhindora|2026": {
   "imdbId": "tt14650074",
@@ -4517,7 +4648,8 @@
     "season": 1,
     "episode": 8
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|queen|2026": {
   "imdbId": null
@@ -4532,7 +4664,8 @@
    "Drama"
   ],
   "runtime": "155 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|#cult|": {
   "imdbId": "tt36915004",
@@ -4545,7 +4678,8 @@
    "Thriller"
   ],
   "runtime": "152 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|418|": {
   "imdbId": "tt38984184",
@@ -4557,7 +4691,8 @@
    "Thriller"
   ],
   "runtime": "157 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|dulhaniya le aaeegi|": {
   "imdbId": "tt37809949",
@@ -4568,7 +4703,8 @@
    "Comedy"
   ],
   "runtime": "127 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|418|2026": {
   "imdbId": "tt38984184",
@@ -4580,7 +4716,8 @@
    "Thriller"
   ],
   "runtime": "157 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|haiku|2026": {
   "imdbId": "tt39239818",
@@ -4593,7 +4730,8 @@
    "Drama"
   ],
   "runtime": "143 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|#cult|2026": {
   "imdbId": "tt36915004",
@@ -4606,7 +4744,8 @@
    "Thriller"
   ],
   "runtime": "152 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|premada oorali|2026": {
   "imdbId": "tt33381528",
@@ -4618,7 +4757,8 @@
    "Drama"
   ],
   "runtime": "155 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|manglik|2026": {
   "imdbId": "tt18969270",
@@ -4644,7 +4784,8 @@
     "id": "tt18969270:1:4",
     "season": 1
    }
-  ]
+  ],
+  "posterOk": false
  },
  "movie|nayyi navelli|": {
   "imdbId": "tt40855841",
@@ -4658,7 +4799,8 @@
    "Drama"
   ],
   "runtime": "138 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|last meal|": {
   "imdbId": "tt50016818",
@@ -4670,7 +4812,8 @@
    "Drama"
   ],
   "runtime": "122 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|don’t trouble the trouble|2026": {
   "imdbId": "tt31841170",
@@ -4683,7 +4826,8 @@
    "Action"
   ],
   "runtime": "156 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|mr & mrs office|2026": {
   "imdbId": "tt50135636",
@@ -4756,7 +4900,8 @@
     "season": 1,
     "episode": 12
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|the vvaan: force of the forest|2026": {
   "imdbId": "tt34498564",
@@ -4769,7 +4914,8 @@
    "Thriller"
   ],
   "runtime": "136 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|lo chudail chali sasural|": {
   "imdbId": "tt43636966",
@@ -4778,7 +4924,8 @@
   "imdbRating": null,
   "genres": null,
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|the vvaan|2026": {
   "imdbId": "tt34498564",
@@ -4791,7 +4938,8 @@
    "Thriller"
   ],
   "runtime": "136 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|teen tigada|": {
   "imdbId": "tt50943841",
@@ -4800,7 +4948,8 @@
   "imdbRating": null,
   "genres": null,
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|insidious: out of the further|": {
   "imdbId": "tt32393988",
@@ -4813,7 +4962,8 @@
    "Thriller"
   ],
   "runtime": "106 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|hanuman ansh|": {
   "imdbId": "tt39390582",
@@ -4824,7 +4974,8 @@
    "Biography"
   ],
   "runtime": "150 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|dhai chaal|": {
   "imdbId": "tt41496092",
@@ -4841,7 +4992,8 @@
     "season": 1,
     "episode": 1
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|delhi 2021|": {
   "imdbId": "tt51547104",
@@ -4852,7 +5004,8 @@
    "Drama"
   ],
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": false
  },
  "series|mahabharat: ek dharmayudh|": {
   "imdbId": "tt38781492",
@@ -4874,7 +5027,8 @@
     "id": "tt38781492:1:3",
     "season": 1
    }
-  ]
+  ],
+  "posterOk": false
  },
  "movie|delhi 2021|2026": {
   "imdbId": "tt51547104",
@@ -4885,7 +5039,8 @@
    "Drama"
   ],
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|aadarsha kutumbam house no: 47 - ak47|": {
   "imdbId": "tt30768979",
@@ -4898,7 +5053,8 @@
    "Action"
   ],
   "runtime": "149 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|aamir|": {
   "imdbId": "tt1241195",
@@ -4911,7 +5067,8 @@
    "Thriller"
   ],
   "runtime": "99 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|dil ki bewafaiyaan|": {
   "imdbId": "tt50369328",
@@ -4925,7 +5082,8 @@
     "id": "tt50369328:1:1",
     "season": 1
    }
-  ]
+  ],
+  "posterOk": false
  },
  "movie|drishyam: the conclusion|": {
   "imdbId": "tt27050858",
@@ -4938,7 +5096,8 @@
    "Mystery"
   ],
   "runtime": "148 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|the narmada story|": {
   "imdbId": "tt40628210",
@@ -4951,7 +5110,8 @@
    "Thriller"
   ],
   "runtime": "121 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|ishaara – a campus beats movie|": {
   "imdbId": "tt52595852",
@@ -4963,7 +5123,8 @@
    "Drama"
   ],
   "runtime": "120 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "series|panchayat|": {
   "imdbId": "tt12004706",
@@ -5176,7 +5337,8 @@
     "season": 5,
     "episode": 8
    }
-  ]
+  ],
+  "posterOk": true
  },
  "series|o saathi re|": {
   "imdbId": "tt35933285",
@@ -5193,7 +5355,8 @@
     "season": 1,
     "episode": 1
    }
-  ]
+  ],
+  "posterOk": true
  },
  "movie|scene|": {
   "imdbId": "tt38192494",
@@ -5206,7 +5369,8 @@
    "Crime"
   ],
   "runtime": "149 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|dalimb|": {
   "imdbId": "tt40415766",
@@ -5217,7 +5381,8 @@
    "Drama"
   ],
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|desu7|": {
   "imdbId": null
@@ -5236,7 +5401,8 @@
    "Mystery"
   ],
   "runtime": "148 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|hanuman ansh|2026": {
   "imdbId": "tt39390582",
@@ -5247,7 +5413,8 @@
    "Biography"
   ],
   "runtime": "150 min",
-  "videos": []
+  "videos": [],
+  "posterOk": true
  },
  "movie|sarvagunn sampann|": {
   "imdbId": "tt28091134",
@@ -5259,6 +5426,7 @@
    "Drama"
   ],
   "runtime": null,
-  "videos": []
+  "videos": [],
+  "posterOk": false
  }
 }
