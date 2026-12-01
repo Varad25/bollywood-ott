@@ -82,6 +82,10 @@ const OVERRIDES = {
   "movie|aadarsha kutumbam house no: 47 - ak47|": "tt30768979", // Cinemeta spells it "AK 47" (with a space)
   "movie|ishaara – a campus beats movie|": "tt52595852", // Cinemeta/IMDb spell it "Ishaara: A Campus Beats Movie" (colon, not en-dash)
   "movie|sarvagunn sampann|": "tt28091134", // Cinemeta/IMDb spell it "Sarvgunn Sampann" (one 'a' after Sarv)
+  "series|the curse of parnashavari|": "tt29496725", // Cinemeta lists it as "Parnashavarir Shaap" (Bengali title)
+  "series|the curse of parnashavari|2023": "tt29496725", // same, year variant
+  "series|parineeta: a love story|": "tt33014566", // Cinemeta/IMDb list it as "Parineeta" (2024 hoichoi series)
+  "series|parineeta: a love story|2024": "tt33014566", // same, year variant
 };
 
 async function enrichOne(t) {

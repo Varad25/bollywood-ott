@@ -7949,7 +7949,161 @@
   "imdbRating": null,
   "genres": null,
   "runtime": null,
-  "videos": [],
+  "videos": [
+   {
+    "id": "tt43636966:1:1",
+    "title": "E1. The Bride's Secret",
+    "season": 1,
+    "episode": 1,
+    "released": "2026-11-18T00:00:00.000Z",
+    "overview": "When a chudail becomes the newest bahu of a Gujarati joint family, her hidden powers turn everyday life into an unexpected adventure.",
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/1/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:2",
+    "title": "E2. My Wife Is A Witch",
+    "season": 1,
+    "episode": 2,
+    "released": "2026-11-19T00:00:00.000Z",
+    "overview": "A forgotten truth spell turns Aarav brutally honest, but chaos erupts when he accidentally reveals Urvashi's biggest secret to the entire family.",
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/2/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:3",
+    "title": "E3. The Truth Spell Chaos",
+    "season": 1,
+    "episode": 3,
+    "released": "2026-11-20T00:00:00.000Z",
+    "overview": "Aarav's truth spell throws the Patel family into disarray as hidden truths come to light. As tensions rise and secrets are exposed, Urvashi finds herself in an increasingly difficult situation.",
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/3/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:4",
+    "title": "E4. The Great Family Split",
+    "season": 1,
+    "episode": 4,
+    "released": "2026-11-21T00:00:00.000Z",
+    "overview": "A misunderstanding sparks a family feud, dividing the Patel household into two camps. As tempers flare and loyalties are tested, Aarav and Urvashi look for a way to restore peace.",
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/4/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:5",
+    "title": "E5. A Love Story Revisited",
+    "season": 1,
+    "episode": 5,
+    "released": "2026-11-23T00:00:00.000Z",
+    "overview": "With the family divided and tensions running high, Aarav and Urvashi attempt to mend relationships by helping Vimla and Narottam relive a special memory from their past, hoping old feelings can heal present conflicts.",
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/5/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:6",
+    "title": "E6. Love, Apologies And New Troubles",
+    "season": 1,
+    "episode": 6,
+    "released": "2026-11-24T00:00:00.000Z",
+    "overview": "With the family finally reunited, peace returns to the household. But just as things settle down, Aarav's growing focus on work creates fresh trouble for Urvashi.",
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/6/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:7",
+    "title": "E7. The Two Sides Of Aarav",
+    "season": 1,
+    "episode": 7,
+    "released": "2026-11-25T00:00:00.000Z",
+    "overview": "Urvashi's magic splits Aarav's priorities in an unexpected way. What begins as a solution soon turns into a fresh challenge as the family struggles to deal with the consequences.",
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/7/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:8",
+    "title": "E8. A Spell Gone Wrong",
+    "season": 1,
+    "episode": 8,
+    "released": "2026-11-26T00:00:00.000Z",
+    "overview": "Urvashi casts a spell on Aarav, making him strict at work and gentle at home. Alarmed by the chaos, she turns to her mother for help.",
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/8/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:9",
+    "title": "E9. A Gentleman At Home",
+    "season": 1,
+    "episode": 9,
+    "released": "2026-11-27T00:00:00.000Z",
+    "overview": "Aarav returns home transformed into a caring family man by Urvashi's magic. As his kindness wins hearts, happiness fills the home.",
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/9/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:10",
+    "title": "E10. Daamad Day Brings A New Mystery",
+    "season": 1,
+    "episode": 10,
+    "released": "2026-11-28T00:00:00.000Z",
+    "overview": "As the family marks Daamad Day by showering their son-in-law with gifts, Aarav surprises everyone with presents of his own. Claiming they are from Urvashi's mother, he leaves the family puzzled and searching for answers.",
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/10/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:11",
+    "title": "Episode 11",
+    "season": 1,
+    "episode": 11,
+    "released": "2026-11-30T00:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/11/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:12",
+    "title": "Episode 12",
+    "season": 1,
+    "episode": 12,
+    "released": "2026-12-01T00:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/12/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:13",
+    "title": "Episode 13",
+    "season": 1,
+    "episode": 13,
+    "released": "2026-12-02T00:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/13/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:14",
+    "title": "Episode 14",
+    "season": 1,
+    "episode": 14,
+    "released": "2026-12-03T00:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/14/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:15",
+    "title": "Episode 15",
+    "season": 1,
+    "episode": 15,
+    "released": "2026-12-04T00:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/15/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:16",
+    "title": "Episode 16",
+    "season": 1,
+    "episode": 16,
+    "released": "2026-12-05T00:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/16/w780.jpg"
+   },
+   {
+    "id": "tt43636966:1:17",
+    "title": "Episode 17",
+    "season": 1,
+    "episode": 17,
+    "released": "2026-12-07T00:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt43636966/1/17/w780.jpg"
+   }
+  ],
   "posterOk": true
  },
  "movie|the vvaan|2026": {
@@ -8646,5 +8800,487 @@
   "runtime": null,
   "videos": [],
   "posterOk": false
+ },
+ "series|the adventures of daadi & jaaga|": {
+  "imdbId": null
+ },
+ "series|bloodlines|": {
+  "imdbId": null
+ },
+ "series|raat abhi baaki hain|": {
+  "imdbId": null
+ },
+ "series|shaadi ka siyappa|": {
+  "imdbId": null
+ },
+ "series|the adventures of daadi & jaaga|2026": {
+  "imdbId": null
+ },
+ "series|bloodlines|2026": {
+  "imdbId": null
+ },
+ "series|melbourne mates|2026": {
+  "imdbId": null
+ },
+ "series|raat abhi baaki hain|2026": {
+  "imdbId": null
+ },
+ "series|shaadi ka siyappa|2025": {
+  "imdbId": null
+ },
+ "movie|garividi lakshmi|2026": {
+  "imdbId": "tt37645628",
+  "poster": "https://live.metahub.space/poster/small/tt37645628/img",
+  "background": "https://live.metahub.space/background/medium/tt37645628/img",
+  "imdbRating": "9.0",
+  "genres": [
+   "Drama",
+   "Family"
+  ],
+  "runtime": "141 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|cult|2026": {
+  "imdbId": "tt36915004",
+  "poster": "https://live.metahub.space/poster/small/tt36915004/img",
+  "background": "https://live.metahub.space/background/medium/tt36915004/img",
+  "imdbRating": "4.1",
+  "genres": [
+   "Horror",
+   "Action",
+   "Thriller"
+  ],
+  "runtime": "152 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "series|dhai chaal|2026": {
+  "imdbId": "tt41496092",
+  "poster": "https://live.metahub.space/poster/small/tt41496092/img",
+  "background": "https://live.metahub.space/background/medium/tt41496092/img",
+  "imdbRating": null,
+  "genres": [
+   "Drama"
+  ],
+  "runtime": null,
+  "videos": [
+   {
+    "id": "tt41496092:1:1",
+    "title": "Episode 1",
+    "season": 1,
+    "episode": 1,
+    "released": "2026-11-27T00:00:00.000Z",
+    "overview": "With dreams, relationships and loyalties put to the test, college student Mayur navigates a ruthless world of politics where every alliance comes with a price.",
+    "thumbnail": "https://episodes.metahub.space/tt41496092/1/1/w780.jpg"
+   }
+  ],
+  "posterOk": true
+ },
+ "movie|the narmada story|2026": {
+  "imdbId": "tt40628210",
+  "poster": "https://live.metahub.space/poster/small/tt40628210/img",
+  "background": "https://live.metahub.space/background/medium/tt40628210/img",
+  "imdbRating": "7.5",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "runtime": "121 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "series|the curse of parnashavari|": {
+  "imdbId": "tt29496725",
+  "poster": "https://live.metahub.space/poster/small/tt29496725/img",
+  "background": "https://live.metahub.space/background/medium/tt29496725/img",
+  "imdbRating": "6.4",
+  "genres": [
+   "Sci-Fi & Fantasy",
+   "Mystery"
+  ],
+  "runtime": "20 min",
+  "videos": [
+   {
+    "id": "tt29496725:1:1",
+    "title": "Obhishopto Chamakpur",
+    "season": 1,
+    "episode": 1,
+    "released": "2023-11-10T00:00:00.000Z",
+    "overview": "A fun vacation of four friends meets a dire fate when one of them begins to sink into a cavern of supernatural power.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/1/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:2",
+    "title": "Ke Tui?",
+    "season": 1,
+    "episode": 2,
+    "released": "2023-11-10T00:00:01.000Z",
+    "overview": "As Mitul's condition becomes increasingly wretched, Titas decides to call in occultist Niren Bhaduri to curb the supernatural force at play.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/2/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:3",
+    "title": "Lajja Korche",
+    "season": 1,
+    "episode": 3,
+    "released": "2023-11-10T00:00:02.000Z",
+    "overview": "When Bhaduri Moshai tries to decipher Mitul's strange behavior, the villagers encounter a terrifying phenomenon in the forest that threatens their lives.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/3/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:4",
+    "title": "Agniparikhha",
+    "season": 1,
+    "episode": 4,
+    "released": "2023-11-10T00:00:03.000Z",
+    "overview": "As Bhaduri Moshai explains how the presence of spirits leads to supernatural powers in the forest, the group comes across the horrifying fate of a village man, Lakpa, and his wife.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/4/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:5",
+    "title": "Abhaya Mudra",
+    "season": 1,
+    "episode": 5,
+    "released": "2023-11-10T00:00:04.000Z",
+    "overview": "Bhaduri Moshai stumbles upon a mysterious sign, using which Mitul had previously indicated a dire situation. He immediately warns the villagers of the imminent mortal peril.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/5/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:6",
+    "title": "Aboron",
+    "season": 1,
+    "episode": 6,
+    "released": "2023-11-10T00:00:05.000Z",
+    "overview": "When the threat of death looms over the villagers owing to the curse of Parnashavari,  Bhaduri Moshai decides to worship Goddess Parnashavari to save Mitul from the pit of death.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/6/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:7",
+    "title": "Shaapmochon",
+    "season": 1,
+    "episode": 7,
+    "released": "2023-11-10T00:00:06.000Z",
+    "overview": "Bhaduri Moshai takes an almost fatal step to awaken Goddess Parnashavari to release everyone from the bad omen. But will that be enough?",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/7/w780.jpg"
+   }
+  ],
+  "posterOk": true
+ },
+ "series|parineeta: a love story|": {
+  "imdbId": "tt33014566",
+  "poster": "https://live.metahub.space/poster/small/tt33014566/img",
+  "background": "https://live.metahub.space/background/medium/tt33014566/img",
+  "imdbRating": "7.4",
+  "genres": [],
+  "runtime": null,
+  "videos": [
+   {
+    "id": "tt33014566:1:1",
+    "title": "Yaadein",
+    "season": 1,
+    "episode": 1,
+    "released": "2024-08-15T00:00:00.000Z",
+    "overview": "After four long years, Shekhar and Lalita cross paths at Monghyr station, reigniting feelings of envy, agony, and desire.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/1/w780.jpg"
+   },
+   {
+    "id": "tt33014566:1:2",
+    "title": "Biti Baatein",
+    "season": 1,
+    "episode": 2,
+    "released": "2024-08-22T00:00:00.000Z",
+    "overview": "At the empty, silent station, Shekhar and Lalita ruminate on moments spent together at a time gone by.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/2/w780.jpg"
+   },
+   {
+    "id": "tt33014566:1:3",
+    "title": "Humraaz",
+    "season": 1,
+    "episode": 3,
+    "released": "2024-08-29T00:00:00.000Z",
+    "overview": "Stranded at the station, Lalita and Shekhar are forced to spend time together and reminisce about things that tore them apart.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/3/w780.jpg"
+   },
+   {
+    "id": "tt33014566:1:4",
+    "title": "Abhimaan",
+    "season": 1,
+    "episode": 4,
+    "released": "2024-09-05T00:00:00.000Z",
+    "overview": "Gurucharan repays his debt to Shekhar's father, and the family moves to Monghyr, marking Lalita and Shekhar's separation.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/4/w780.jpg"
+   },
+   {
+    "id": "tt33014566:1:5",
+    "title": "Rishta",
+    "season": 1,
+    "episode": 5,
+    "released": "2024-09-12T00:00:00.000Z",
+    "overview": "Lalita leaves the station with Girin, and Shekhar, saddled by the sight, returns home, only to find Lalita back in Kolkata.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/5/w780.jpg"
+   },
+   {
+    "id": "tt33014566:1:6",
+    "title": "Milaap",
+    "season": 1,
+    "episode": 6,
+    "released": "2024-09-19T00:00:00.000Z",
+    "overview": "When Girin reaches out to Shekhar to sell off Gurucharan's home, a startling truth emerges.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/6/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:1",
+    "title": "Bohu Juger Opaar Hotey",
+    "season": 2,
+    "episode": 1,
+    "released": "2024-09-19T00:00:01.000Z",
+    "overview": "After four long years, Shekhar and Lalita cross paths at Monghyr station, reigniting feelings of envy, agony, and desire.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/1/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:2",
+    "title": "Purano Shei Diner Koth...",
+    "season": 2,
+    "episode": 2,
+    "released": "2024-09-19T00:00:02.000Z",
+    "overview": "At the empty, silent station, Shekhar and Lalita ruminate on moments spent together at a time gone by.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/2/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:3",
+    "title": "Shuk Sari",
+    "season": 2,
+    "episode": 3,
+    "released": "2024-09-19T00:00:03.000Z",
+    "overview": "Stranded at the station, Lalita and Shekhar are forced to spend time together and reminisce about things that tore them apart.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/3/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:4",
+    "title": "Michhey Obhiman",
+    "season": 2,
+    "episode": 4,
+    "released": "2024-09-19T00:00:04.000Z",
+    "overview": "Gurucharan repays his debt to Shekhar's father, and the family moves to Monghyr, marking Lalita and Shekhar's separation.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/4/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:5",
+    "title": "Robey Na Goponey",
+    "season": 2,
+    "episode": 5,
+    "released": "2024-09-19T00:00:05.000Z",
+    "overview": "Lalita leaves the station with Girin, and Shekhar, saddled by the sight, returns home, only to find Lalita back in Kolkata.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/5/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:6",
+    "title": "Tumi Sondharo Meghomal...",
+    "season": 2,
+    "episode": 6,
+    "released": "2024-09-19T00:00:06.000Z",
+    "overview": "When Girin reaches out to Shekhar to sell off Gurucharan's home, a startling truth emerges.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/6/w780.jpg"
+   }
+  ],
+  "posterOk": true
+ },
+ "series|the curse of parnashavari|2023": {
+  "imdbId": "tt29496725",
+  "poster": "https://live.metahub.space/poster/small/tt29496725/img",
+  "background": "https://live.metahub.space/background/medium/tt29496725/img",
+  "imdbRating": "6.4",
+  "genres": [
+   "Sci-Fi & Fantasy",
+   "Mystery"
+  ],
+  "runtime": "20 min",
+  "videos": [
+   {
+    "id": "tt29496725:1:1",
+    "title": "Obhishopto Chamakpur",
+    "season": 1,
+    "episode": 1,
+    "released": "2023-11-10T00:00:00.000Z",
+    "overview": "A fun vacation of four friends meets a dire fate when one of them begins to sink into a cavern of supernatural power.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/1/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:2",
+    "title": "Ke Tui?",
+    "season": 1,
+    "episode": 2,
+    "released": "2023-11-10T00:00:01.000Z",
+    "overview": "As Mitul's condition becomes increasingly wretched, Titas decides to call in occultist Niren Bhaduri to curb the supernatural force at play.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/2/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:3",
+    "title": "Lajja Korche",
+    "season": 1,
+    "episode": 3,
+    "released": "2023-11-10T00:00:02.000Z",
+    "overview": "When Bhaduri Moshai tries to decipher Mitul's strange behavior, the villagers encounter a terrifying phenomenon in the forest that threatens their lives.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/3/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:4",
+    "title": "Agniparikhha",
+    "season": 1,
+    "episode": 4,
+    "released": "2023-11-10T00:00:03.000Z",
+    "overview": "As Bhaduri Moshai explains how the presence of spirits leads to supernatural powers in the forest, the group comes across the horrifying fate of a village man, Lakpa, and his wife.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/4/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:5",
+    "title": "Abhaya Mudra",
+    "season": 1,
+    "episode": 5,
+    "released": "2023-11-10T00:00:04.000Z",
+    "overview": "Bhaduri Moshai stumbles upon a mysterious sign, using which Mitul had previously indicated a dire situation. He immediately warns the villagers of the imminent mortal peril.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/5/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:6",
+    "title": "Aboron",
+    "season": 1,
+    "episode": 6,
+    "released": "2023-11-10T00:00:05.000Z",
+    "overview": "When the threat of death looms over the villagers owing to the curse of Parnashavari,  Bhaduri Moshai decides to worship Goddess Parnashavari to save Mitul from the pit of death.",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/6/w780.jpg"
+   },
+   {
+    "id": "tt29496725:1:7",
+    "title": "Shaapmochon",
+    "season": 1,
+    "episode": 7,
+    "released": "2023-11-10T00:00:06.000Z",
+    "overview": "Bhaduri Moshai takes an almost fatal step to awaken Goddess Parnashavari to release everyone from the bad omen. But will that be enough?",
+    "thumbnail": "https://episodes.metahub.space/tt29496725/1/7/w780.jpg"
+   }
+  ],
+  "posterOk": true
+ },
+ "series|parineeta: a love story|2024": {
+  "imdbId": "tt33014566",
+  "poster": "https://live.metahub.space/poster/small/tt33014566/img",
+  "background": "https://live.metahub.space/background/medium/tt33014566/img",
+  "imdbRating": "7.4",
+  "genres": [],
+  "runtime": null,
+  "videos": [
+   {
+    "id": "tt33014566:1:1",
+    "title": "Yaadein",
+    "season": 1,
+    "episode": 1,
+    "released": "2024-08-15T00:00:00.000Z",
+    "overview": "After four long years, Shekhar and Lalita cross paths at Monghyr station, reigniting feelings of envy, agony, and desire.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/1/w780.jpg"
+   },
+   {
+    "id": "tt33014566:1:2",
+    "title": "Biti Baatein",
+    "season": 1,
+    "episode": 2,
+    "released": "2024-08-22T00:00:00.000Z",
+    "overview": "At the empty, silent station, Shekhar and Lalita ruminate on moments spent together at a time gone by.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/2/w780.jpg"
+   },
+   {
+    "id": "tt33014566:1:3",
+    "title": "Humraaz",
+    "season": 1,
+    "episode": 3,
+    "released": "2024-08-29T00:00:00.000Z",
+    "overview": "Stranded at the station, Lalita and Shekhar are forced to spend time together and reminisce about things that tore them apart.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/3/w780.jpg"
+   },
+   {
+    "id": "tt33014566:1:4",
+    "title": "Abhimaan",
+    "season": 1,
+    "episode": 4,
+    "released": "2024-09-05T00:00:00.000Z",
+    "overview": "Gurucharan repays his debt to Shekhar's father, and the family moves to Monghyr, marking Lalita and Shekhar's separation.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/4/w780.jpg"
+   },
+   {
+    "id": "tt33014566:1:5",
+    "title": "Rishta",
+    "season": 1,
+    "episode": 5,
+    "released": "2024-09-12T00:00:00.000Z",
+    "overview": "Lalita leaves the station with Girin, and Shekhar, saddled by the sight, returns home, only to find Lalita back in Kolkata.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/5/w780.jpg"
+   },
+   {
+    "id": "tt33014566:1:6",
+    "title": "Milaap",
+    "season": 1,
+    "episode": 6,
+    "released": "2024-09-19T00:00:00.000Z",
+    "overview": "When Girin reaches out to Shekhar to sell off Gurucharan's home, a startling truth emerges.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/1/6/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:1",
+    "title": "Bohu Juger Opaar Hotey",
+    "season": 2,
+    "episode": 1,
+    "released": "2024-09-19T00:00:01.000Z",
+    "overview": "After four long years, Shekhar and Lalita cross paths at Monghyr station, reigniting feelings of envy, agony, and desire.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/1/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:2",
+    "title": "Purano Shei Diner Koth...",
+    "season": 2,
+    "episode": 2,
+    "released": "2024-09-19T00:00:02.000Z",
+    "overview": "At the empty, silent station, Shekhar and Lalita ruminate on moments spent together at a time gone by.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/2/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:3",
+    "title": "Shuk Sari",
+    "season": 2,
+    "episode": 3,
+    "released": "2024-09-19T00:00:03.000Z",
+    "overview": "Stranded at the station, Lalita and Shekhar are forced to spend time together and reminisce about things that tore them apart.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/3/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:4",
+    "title": "Michhey Obhiman",
+    "season": 2,
+    "episode": 4,
+    "released": "2024-09-19T00:00:04.000Z",
+    "overview": "Gurucharan repays his debt to Shekhar's father, and the family moves to Monghyr, marking Lalita and Shekhar's separation.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/4/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:5",
+    "title": "Robey Na Goponey",
+    "season": 2,
+    "episode": 5,
+    "released": "2024-09-19T00:00:05.000Z",
+    "overview": "Lalita leaves the station with Girin, and Shekhar, saddled by the sight, returns home, only to find Lalita back in Kolkata.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/5/w780.jpg"
+   },
+   {
+    "id": "tt33014566:2:6",
+    "title": "Tumi Sondharo Meghomal...",
+    "season": 2,
+    "episode": 6,
+    "released": "2024-09-19T00:00:06.000Z",
+    "overview": "When Girin reaches out to Shekhar to sell off Gurucharan's home, a startling truth emerges.",
+    "thumbnail": "https://episodes.metahub.space/tt33014566/2/6/w780.jpg"
+   }
+  ],
+  "posterOk": true
  }
 }
