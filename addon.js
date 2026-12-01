@@ -122,6 +122,10 @@ function toMeta(t) {
     if (e.background) meta.background = e.background;
     if (e.imdbRating) meta.imdbRating = e.imdbRating;
     if (e.runtime) meta.runtime = e.runtime;
+    // Series need their episode list in the meta: Stremio/Nuvio build
+    // the season/episode picker from it, and stream addons attach to
+    // each episode's video id. Without it a series page is a dead end.
+    if (t.type === "series" && e.videos && e.videos.length) meta.videos = e.videos;
   }
   return meta;
 }

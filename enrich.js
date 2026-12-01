@@ -31,6 +31,21 @@ const FORCE = process.argv.includes("--force");
 const keyOf = (t) => `${t.type}|${t.name.toLowerCase()}|${t.year || ""}`;
 const norm = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
+// Full episode shape for series metas: Stremio/Nuvio render the season
+// and episode picker from the meta's videos array, and stream addons
+// attach to each episode's id (tt…:season:episode). Storing only
+// id/season/episode (the pre-2026-11-30 shape) leaves series pages with
+// no episodes and nothing to play.
+const mapVideo = (v) => ({
+  id: v.id,
+  title: v.title || v.name || `Episode ${v.episode}`,
+  season: v.season,
+  episode: v.episode,
+  released: v.released || null,
+  overview: v.overview || null,
+  thumbnail: v.thumbnail || null,
+});
+
 function collectTitles() {
   const out = new Map();
   try {
@@ -81,9 +96,7 @@ async function enrichOne(t) {
       imdbRating: meta.imdbRating || null,
       genres: meta.genres || null,
       runtime: meta.runtime || null,
-      videos: (meta.videos || [])
-        .map((v) => ({ id: v.id, season: v.season, episode: v.episode }))
-        .slice(0, 500),
+      videos: (meta.videos || []).map(mapVideo).slice(0, 500),
     };
   }
   const q = encodeURIComponent(t.name);
@@ -112,9 +125,7 @@ async function enrichOne(t) {
     imdbRating: meta.imdbRating || null,
     genres: meta.genres || null,
     runtime: meta.runtime || null,
-    videos: (meta.videos || [])
-      .map((v) => ({ id: v.id, season: v.season, episode: v.episode }))
-      .slice(0, 500),
+    videos: (meta.videos || []).map(mapVideo).slice(0, 500),
   };
 }
 
@@ -140,6 +151,28 @@ async function enrichOne(t) {
   }
   fs.writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 1));
   console.log(`Enrichment: ${matched} matched, ${missed} unmatched, ${skipped} cached (${titles.length} titles)`);
+
+  // Series episode refresh (2026-11-30): cache entries enriched before
+  // mapVideo stored videos without titles, which isn't enough for
+  // Stremio/Nuvio to render an episode list. Re-fetch the Cinemeta meta
+  // for any matched series whose stored videos lack titles and store
+  // the full episode shape.
+  let refreshed = 0;
+  for (const t of titles) {
+    if (t.type !== "series") continue;
+    const e = cache[keyOf(t)];
+    if (!e || !e.imdbId) continue;
+    if (e.videos && e.videos.length && e.videos.every((v) => v.title)) continue;
+    try {
+      const full = await getJson(`${CINEMETA}/meta/series/${e.imdbId}.json`);
+      e.videos = ((full.meta || {}).videos || []).map(mapVideo).slice(0, 500);
+      refreshed++;
+      console.log(`  ↻ ${t.name} — episode list refreshed (${e.videos.length} episodes)`);
+    } catch (_) {}
+    await sleep(120);
+  }
+  if (refreshed) fs.writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 1));
+  console.log(`Series episode refresh: ${refreshed} series updated`);
 
   // Poster liveness (user request, 2026-11-30): the catalog drops titles
   // whose poster doesn't actually load. Metahub 307-redirects missing
