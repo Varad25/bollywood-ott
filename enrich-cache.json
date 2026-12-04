@@ -9723,5 +9723,87 @@
   "runtime": null,
   "videos": [],
   "posterOk": true
+ },
+ "series|chaalchitra: the sacred frame|": {
+  "imdbId": null
+ },
+ "movie|pitch to get rich|": {
+  "imdbId": null
+ },
+ "movie|oh humnava - tum dena saath mera|": {
+  "imdbId": null
+ },
+ "movie|kiska kasoor|": {
+  "imdbId": null
+ },
+ "movie|uttar da puttar|": {
+  "imdbId": "tt43215564",
+  "poster": "https://images.metahub.space/poster/small/tt43215564/img",
+  "background": "https://images.metahub.space/background/medium/tt43215564/img",
+  "imdbRating": "7.8",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "runtime": "103 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|mookuthi amman 2|": {
+  "imdbId": "tt32909364",
+  "poster": "https://live.metahub.space/poster/small/tt32909364/img",
+  "background": "https://live.metahub.space/background/medium/tt32909364/img",
+  "imdbRating": "7.5",
+  "genres": [
+   "Fantasy",
+   "Drama",
+   "Comedy"
+  ],
+  "runtime": "144 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "series|chaalchitra: the sacred frame|2026": {
+  "imdbId": null
+ },
+ "movie|jo bachay hain sang samait lo, aka \"all the love our hearts carry,\" season 1|2026": {
+  "imdbId": null
+ },
+ "series|o saathi re|2026": {
+  "imdbId": "tt35933285",
+  "poster": "https://live.metahub.space/poster/small/tt35933285/img",
+  "background": "https://live.metahub.space/background/medium/tt35933285/img",
+  "imdbRating": null,
+  "genres": [
+   "Drama"
+  ],
+  "runtime": null,
+  "videos": [
+   {
+    "id": "tt35933285:1:1",
+    "title": "Episode 1",
+    "season": 1,
+    "episode": 1,
+    "released": "2026-12-04T00:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt35933285/1/1/w780.jpg"
+   }
+  ],
+  "posterOk": true
+ },
+ "movie|alluda majaka!|1995": {
+  "imdbId": null
+ },
+ "movie|gharana mogudu|1992": {
+  "imdbId": "tt0245917",
+  "poster": "https://live.metahub.space/poster/small/tt0245917/img",
+  "background": "https://live.metahub.space/background/medium/tt0245917/img",
+  "imdbRating": "7.5",
+  "genres": [
+   "Drama"
+  ],
+  "runtime": "149 min",
+  "videos": [],
+  "posterOk": true
  }
 }
