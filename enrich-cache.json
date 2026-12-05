@@ -8291,7 +8291,7 @@
     "thumbnail": null
    }
   ],
-  "posterOk": false
+  "posterOk": true
  },
  "movie|drishyam: the conclusion|": {
   "imdbId": "tt27050858",
@@ -9803,6 +9803,47 @@
    "Drama"
   ],
   "runtime": "149 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|shatak|": {
+  "imdbId": "tt39328471",
+  "poster": "https://images.metahub.space/poster/small/tt39328471/img",
+  "background": "https://images.metahub.space/background/medium/tt39328471/img",
+  "imdbRating": "3.3",
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "runtime": "112 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|shubh shagun shehnaaiyan|": {
+  "imdbId": null
+ },
+ "movie|the gallerist|": {
+  "imdbId": "tt34382912",
+  "poster": "https://images.metahub.space/poster/small/tt34382912/img",
+  "background": "https://images.metahub.space/background/medium/tt34382912/img",
+  "imdbRating": null,
+  "genres": [
+   "Thriller"
+  ],
+  "runtime": "94 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|my crazy feminist girlfriend|": {
+  "imdbId": "tt39107065",
+  "poster": "https://live.metahub.space/poster/small/tt39107065/img",
+  "background": "https://live.metahub.space/background/medium/tt39107065/img",
+  "imdbRating": null,
+  "genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "runtime": "97 min",
   "videos": [],
   "posterOk": true
  }
