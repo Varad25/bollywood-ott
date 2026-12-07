@@ -8291,7 +8291,7 @@
     "thumbnail": null
    }
   ],
-  "posterOk": true
+  "posterOk": false
  },
  "movie|drishyam: the conclusion|": {
   "imdbId": "tt27050858",
@@ -9846,5 +9846,24 @@
   "runtime": "97 min",
   "videos": [],
   "posterOk": true
+ },
+ "series|dr. hassan|": {
+  "imdbId": "tt51408055",
+  "poster": "https://images.metahub.space/poster/small/tt51408055/img",
+  "background": null,
+  "imdbRating": null,
+  "genres": null,
+  "runtime": null,
+  "videos": [
+   {
+    "id": "tt51408055:1:1",
+    "title": "Episode #1.1",
+    "season": 1,
+    "released": null,
+    "overview": null,
+    "thumbnail": null
+   }
+  ],
+  "posterOk": false
  }
 }
