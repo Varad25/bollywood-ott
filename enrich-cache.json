@@ -8291,7 +8291,7 @@
     "thumbnail": null
    }
   ],
-  "posterOk": false
+  "posterOk": true
  },
  "movie|drishyam: the conclusion|": {
   "imdbId": "tt27050858",
@@ -9865,5 +9865,92 @@
    }
   ],
   "posterOk": false
+ },
+ "movie|bouma|": {
+  "imdbId": "tt44878818",
+  "poster": "https://live.metahub.space/poster/small/tt44878818/img",
+  "background": "https://live.metahub.space/background/medium/tt44878818/img",
+  "imdbRating": "8.5",
+  "genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "runtime": "113 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|pradhama drishtiya kuttakkar|": {
+  "imdbId": "tt38265603",
+  "poster": "https://images.metahub.space/poster/small/tt38265603/img",
+  "background": "https://images.metahub.space/background/medium/tt38265603/img",
+  "imdbRating": null,
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "runtime": "161 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|bouma|2026": {
+  "imdbId": "tt44878818",
+  "poster": "https://live.metahub.space/poster/small/tt44878818/img",
+  "background": "https://live.metahub.space/background/medium/tt44878818/img",
+  "imdbRating": "8.5",
+  "genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "runtime": "113 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|boss|2006": {
+  "imdbId": null
+ },
+ "movie|eduruleni manishi|2005": {
+  "imdbId": null
+ },
+ "movie|hello brother|1994": {
+  "imdbId": "tt0282554",
+  "poster": "https://live.metahub.space/poster/small/tt0282554/img",
+  "background": "https://live.metahub.space/background/medium/tt0282554/img",
+  "imdbRating": "7.4",
+  "genres": [
+   "Action",
+   "Comedy"
+  ],
+  "runtime": "159 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|krishnarjuna|2008": {
+  "imdbId": "tt1150946",
+  "poster": "https://images.metahub.space/poster/small/tt1150946/img",
+  "background": "https://images.metahub.space/background/medium/tt1150946/img",
+  "imdbRating": "4.1",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "runtime": "145 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|raju gari gadhi 2|2017": {
+  "imdbId": "tt6280328",
+  "poster": "https://images.metahub.space/poster/small/tt6280328/img",
+  "background": "https://images.metahub.space/background/medium/tt6280328/img",
+  "imdbRating": "5.3",
+  "genres": [
+   "Comedy",
+   "Horror",
+   "Thriller"
+  ],
+  "runtime": "127 min",
+  "videos": [],
+  "posterOk": true
  }
 }
