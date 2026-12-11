@@ -9952,5 +9952,95 @@
   "runtime": "127 min",
   "videos": [],
   "posterOk": true
+ },
+ "movie|prahaar: the untold story of ujjwal nikam|": {
+  "imdbId": "tt28773062",
+  "poster": "https://live.metahub.space/poster/small/tt28773062/img",
+  "background": "https://live.metahub.space/background/medium/tt28773062/img",
+  "imdbRating": "8.5",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "runtime": "141 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|dnk|": {
+  "imdbId": null
+ },
+ "movie|john doe|": {
+  "imdbId": "tt49855692",
+  "poster": "https://live.metahub.space/poster/small/tt49855692/img",
+  "background": "https://live.metahub.space/background/medium/tt49855692/img",
+  "imdbRating": "8.9",
+  "genres": [
+   "Action",
+   "Mystery",
+   "Thriller"
+  ],
+  "runtime": "149 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "series|band baja badhaai: the big fat indian weddings|": {
+  "imdbId": null
+ },
+ "movie|campus beats: grand finale|": {
+  "imdbId": null
+ },
+ "movie|dnk|2026": {
+  "imdbId": null
+ },
+ "movie|john doe|2026": {
+  "imdbId": "tt49855692",
+  "poster": "https://live.metahub.space/poster/small/tt49855692/img",
+  "background": "https://live.metahub.space/background/medium/tt49855692/img",
+  "imdbRating": "8.9",
+  "genres": [
+   "Action",
+   "Mystery",
+   "Thriller"
+  ],
+  "runtime": "149 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|prahaar: the untold story of ujjwal nikam|2026": {
+  "imdbId": "tt28773062",
+  "poster": "https://live.metahub.space/poster/small/tt28773062/img",
+  "background": "https://live.metahub.space/background/medium/tt28773062/img",
+  "imdbRating": "8.5",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "runtime": "141 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|nayyi navelli|2026": {
+  "imdbId": "tt40855841",
+  "poster": "https://live.metahub.space/poster/small/tt40855841/img",
+  "background": "https://live.metahub.space/background/medium/tt40855841/img",
+  "imdbRating": "5.4",
+  "genres": [
+   "Adventure",
+   "Fantasy",
+   "Comedy",
+   "Drama"
+  ],
+  "runtime": "138 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "series|band baja badhaai: the big fat indian weddings|2026": {
+  "imdbId": null
+ },
+ "series|manasamangal|2026": {
+  "imdbId": null
+ },
+ "series|praner majhe aye|2026": {
+  "imdbId": null
  }
 }
