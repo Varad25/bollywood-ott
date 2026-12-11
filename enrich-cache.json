@@ -10042,5 +10042,60 @@
  },
  "series|praner majhe aye|2026": {
   "imdbId": null
+ },
+ "movie|itllu arjuna|": {
+  "imdbId": "tt39131708",
+  "poster": "https://live.metahub.space/poster/small/tt39131708/img",
+  "background": "https://live.metahub.space/background/medium/tt39131708/img",
+  "imdbRating": "9.7",
+  "genres": [
+   "Action",
+   "Romance",
+   "Thriller"
+  ],
+  "runtime": "164 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|fall 2: deadpoint|": {
+  "imdbId": "tt31192372",
+  "poster": "https://images.metahub.space/poster/small/tt31192372/img",
+  "background": "https://images.metahub.space/background/medium/tt31192372/img",
+  "imdbRating": "5.3",
+  "genres": [
+   "Adventure",
+   "Drama",
+   "Thriller"
+  ],
+  "runtime": "98 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|bhogi|2026": {
+  "imdbId": "tt33056753",
+  "poster": "https://live.metahub.space/poster/small/tt33056753/img",
+  "background": "https://live.metahub.space/background/medium/tt33056753/img",
+  "imdbRating": "9.5",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "runtime": "154 min",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|itllu arjuna|2026": {
+  "imdbId": "tt39131708",
+  "poster": "https://live.metahub.space/poster/small/tt39131708/img",
+  "background": "https://live.metahub.space/background/medium/tt39131708/img",
+  "imdbRating": "9.7",
+  "genres": [
+   "Action",
+   "Romance",
+   "Thriller"
+  ],
+  "runtime": "164 min",
+  "videos": [],
+  "posterOk": true
  }
 }
