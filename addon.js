@@ -216,6 +216,33 @@ function loadOtherBaseline() {
 const CATALOG_BLOCKLIST = [/^chhota bheem\b/i];
 const catalogBlocked = (t) => CATALOG_BLOCKLIST.some((re) => re.test(t.name));
 
+// Indian-only catalog (user request, 2026-12-13): non-Indian titles are
+// out even when a Hindi dub exists (e.g. Fall 2: Deadpoint, The
+// Gallerist). A title with a known original language stays only when
+// that language is Indian; "Hindi-dubbed" alone does not qualify.
+// Alerted titles with no language recorded are Indian unless named
+// below (foreign titles that slipped in via the Hindi-dub rule).
+const INDIAN_LANGUAGES = [
+  "hindi", "tamil", "telugu", "malayalam", "kannada", "marathi",
+  "bengali", "punjabi", "gujarati", "odia", "oriya", "assamese",
+  "urdu", "bhojpuri", "rajasthani", "haryanvi", "tulu", "konkani",
+  "maithili", "sanskrit", "manipuri", "dogri", "kashmiri", "nepali",
+  "sindhi", "santali", "awadhi", "chhattisgarhi", "magahi",
+];
+const NON_INDIAN_TITLES = new Set([
+  "fall 2: deadpoint",
+  "the gallerist",
+  "my crazy feminist girlfriend",
+  "insidious: out of the further",
+  "oh my ghost",
+]);
+const isIndianTitle = (t) => {
+  if (NON_INDIAN_TITLES.has(t.name.toLowerCase())) return false;
+  if (!t.language) return true;
+  const langs = t.language.toLowerCase().split(/[,/]/).map((s) => s.trim());
+  return langs.some((l) => INDIAN_LANGUAGES.includes(l));
+};
+
 // IMDb-only catalogs (user request, 2026-11-07): a title appears in a
 // catalog only when build-time enrichment found an IMDb ID for it.
 // Without one, its detail page is a dead-end custom ab: page that the
@@ -285,6 +312,8 @@ function catalogMetas(catalogId, type, search) {
       })
       .map((x) => x.t);
   }
+  // Indian-only (user request, 2026-12-13).
+  titles = titles.filter(isIndianTitle);
   // IMDb-only: drop every title enrichment could not match to an IMDb ID.
   titles = titles.filter(hasImdbId);
   // Poster-required and released-only (user requests, 2026-11-30).
