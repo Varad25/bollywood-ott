@@ -114,7 +114,7 @@ function toMeta(t) {
     name: t.name,
     releaseInfo: t.year || undefined,
     year: t.year || undefined,
-    description: bits.join(" "),
+    description: (e && e.description) || bits.join(" "),
     genres: e && e.genres && e.genres.length ? e.genres : ["Indian", t.platform],
   };
   if (e) {

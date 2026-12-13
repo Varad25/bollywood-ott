@@ -100,6 +100,7 @@ async function enrichOne(t) {
       imdbRating: meta.imdbRating || null,
       genres: meta.genres || null,
       runtime: meta.runtime || null,
+      description: meta.description || null,
       videos: (meta.videos || []).map(mapVideo).slice(0, 500),
     };
   }
@@ -129,6 +130,7 @@ async function enrichOne(t) {
     imdbRating: meta.imdbRating || null,
     genres: meta.genres || null,
     runtime: meta.runtime || null,
+    description: meta.description || null,
     videos: (meta.videos || []).map(mapVideo).slice(0, 500),
   };
 }
@@ -177,6 +179,22 @@ async function enrichOne(t) {
   }
   if (refreshed) fs.writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 1));
   console.log(`Series episode refresh: ${refreshed} series updated`);
+
+  // Description backfill (user request, 2026-12-13): catalog shows the
+  // IMDb/Cinemeta plot description instead of "New on <platform>".
+  let descFilled = 0;
+  for (const t of titles) {
+    const e = cache[keyOf(t)];
+    if (!e || !e.imdbId || e.description) continue;
+    try {
+      const full = await getJson(`${CINEMETA}/meta/${t.type}/${e.imdbId}.json`);
+      e.description = (full.meta || {}).description || null;
+      if (e.description) descFilled++;
+    } catch (_) {}
+    await sleep(60);
+  }
+  if (descFilled) fs.writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 1));
+  console.log(`Description backfill: ${descFilled} descriptions added`);
 
   // Poster liveness (user request, 2026-11-30): the catalog drops titles
   // whose poster doesn't actually load. Metahub 307-redirects missing
