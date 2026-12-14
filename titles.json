@@ -450,5 +450,35 @@
     "title": "Fall 2: Deadpoint",
     "platform": "Lionsgate Play (India)",
     "alertDate": "2026-12-11"
+  },
+  {
+    "title": "Courage",
+    "platform": "Amazon Prime",
+    "alertDate": "2026-12-14",
+    "releaseDate": "2026-12-18"
+  },
+  {
+    "title": "Call Me Bae, Season 2",
+    "platform": "Amazon Prime",
+    "alertDate": "2026-12-14",
+    "releaseDate": "2026-12-17"
+  },
+  {
+    "title": "Chor Nikal Ke Bhaga 2",
+    "platform": "Netflix",
+    "alertDate": "2026-12-14",
+    "releaseDate": "2026-12-17"
+  },
+  {
+    "title": "Ramayana: Rise of a Legend",
+    "platform": "JioHotstar (India)",
+    "alertDate": "2026-12-14",
+    "releaseDate": "2026-12-17"
+  },
+  {
+    "title": "Chiranjeevi's Megaverse",
+    "platform": "Netflix",
+    "alertDate": "2026-12-14",
+    "releaseDate": "2026-12-18"
   }
 ]
