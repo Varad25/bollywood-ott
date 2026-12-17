@@ -10387,5 +10387,264 @@
  },
  "movie|chiranjeevi's megaverse|": {
   "imdbId": null
+ },
+ "movie|bandaa singh chaudhary|": {
+  "imdbId": "tt33529930",
+  "poster": "https://live.metahub.space/poster/small/tt33529930/img",
+  "background": "https://live.metahub.space/background/medium/tt33529930/img",
+  "imdbRating": "5.9",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "runtime": "113 min",
+  "description": "An upcoming film starring Arshad Warsi.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|melcow pondicherry|": {
+  "imdbId": "tt41296534",
+  "poster": "https://live.metahub.space/poster/small/tt41296534/img",
+  "background": "https://live.metahub.space/background/medium/tt41296534/img",
+  "imdbRating": "8.2",
+  "genres": [
+   "Comedy",
+   "Thriller"
+  ],
+  "runtime": "117 min",
+  "description": "A group of friends from Keralam embark on a trip to Pondicherry, where a series of unexpected events unfolds.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|ot-8 mrityulok|": {
+  "imdbId": null
+ },
+ "movie|o.m: operation mole|": {
+  "imdbId": "tt34515768",
+  "poster": "https://live.metahub.space/poster/small/tt34515768/img",
+  "background": "https://live.metahub.space/background/medium/tt34515768/img",
+  "imdbRating": "8.5",
+  "genres": [
+   "Crime",
+   "Action",
+   "Thriller"
+  ],
+  "runtime": "178 min",
+  "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|aakasamlo oka tara|": {
+  "imdbId": "tt33044571",
+  "poster": "https://live.metahub.space/poster/small/tt33044571/img",
+  "background": "https://live.metahub.space/background/medium/tt33044571/img",
+  "imdbRating": "8.6",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "runtime": "159 min",
+  "description": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|love, scam aur dhokha: the suresh chandrashekhar story|": {
+  "imdbId": null
+ },
+ "movie|avvai shanmughi|1996": {
+  "imdbId": null
+ },
+ "movie|the appakutty|2026": {
+  "imdbId": null
+ },
+ "series|call me bae|2026": {
+  "imdbId": "tt21908964",
+  "poster": "https://images.metahub.space/poster/small/tt21908964/img",
+  "background": "https://images.metahub.space/background/medium/tt21908964/img",
+  "imdbRating": "6.1",
+  "genres": [
+   "Romance"
+  ],
+  "runtime": "40 min",
+  "description": "Downsized from heiress to hustler, 'Bae' discovers her most valuable assets aren't her diamonds, but her street-smart style. Broke, but refusing to be broken, she navigates the newsrooms of Mumbai and her better self while breakin...",
+  "videos": [
+   {
+    "id": "tt21908964:1:1",
+    "title": "The Golden Girl Messes Up",
+    "season": 1,
+    "episode": 1,
+    "released": "2024-09-06T04:00:00.000Z",
+    "overview": "A massive scandal turns Bella 'Bae' Chowdhury's perfect life upside down, as she downgrades from rich heiress to broke homeless. With her South Delhi family and friends disowning her, Bae finds herself on the streets, armed with little more than her fashion sense and fortitude. Where to next?",
+    "thumbnail": "https://episodes.metahub.space/tt21908964/1/1/w780.jpg"
+   },
+   {
+    "id": "tt21908964:1:2",
+    "title": "Bae in Bombay",
+    "season": 1,
+    "episode": 2,
+    "released": "2024-09-06T04:00:00.000Z",
+    "overview": "Bae’s search for a solution leads her to Mumbai, but it’s not going to be so easy to fix everything. When family fails her, it is fun new friends like Saira that prop her up. But her woes aren’t over as Bae girds herself to face the fire of an influential man.",
+    "thumbnail": "https://episodes.metahub.space/tt21908964/1/2/w780.jpg"
+   },
+   {
+    "id": "tt21908964:1:3",
+    "title": "Bae Gets to Work",
+    "season": 1,
+    "episode": 3,
+    "released": "2024-09-06T04:00:00.000Z",
+    "overview": "Bae takes on her first proper job as a journalist with Neel's help. She may have also found a flat and a flat mate in Tammarrah... and maybe even her first story.",
+    "thumbnail": "https://episodes.metahub.space/tt21908964/1/3/w780.jpg"
+   },
+   {
+    "id": "tt21908964:1:4",
+    "title": "Bae Tries to Fit In",
+    "season": 1,
+    "episode": 4,
+    "released": "2024-09-06T04:00:00.000Z",
+    "overview": "Bae is struggling with tussles with Tammarah at home, while Satyajit at work makes her life a living hell. To add to the confusion, a blast from her past shows up at her doorstep.",
+    "thumbnail": "https://episodes.metahub.space/tt21908964/1/4/w780.jpg"
+   },
+   {
+    "id": "tt21908964:1:5",
+    "title": "Triple Trouble For Bae",
+    "season": 1,
+    "episode": 5,
+    "released": "2024-09-06T04:00:00.000Z",
+    "overview": "Bae plunges into the investigation of an important story with help from Tammarrah, Saira and Prince, while her love life hangs on a precipice with Neel, Prince and Agastya in the mix.",
+    "thumbnail": "https://episodes.metahub.space/tt21908964/1/5/w780.jpg"
+   },
+   {
+    "id": "tt21908964:1:6",
+    "title": "Bae Tries to be a Journalist",
+    "season": 1,
+    "episode": 6,
+    "released": "2024-09-06T04:00:00.000Z",
+    "overview": "Bae’s spirit to get to the bottom of the story is deterred when she finds herself forced to confront the past she has been working to move on from. When she lands on her face, help comes from an unexpected source.",
+    "thumbnail": "https://episodes.metahub.space/tt21908964/1/6/w780.jpg"
+   },
+   {
+    "id": "tt21908964:1:7",
+    "title": "Bae Cracks the Code",
+    "season": 1,
+    "episode": 7,
+    "released": "2024-09-06T04:00:00.000Z",
+    "overview": "Reinvigorated, Bae goes all in on her investigation to help the person who trusted her, leading her and her friends to land up in a soup with a dangerous man.",
+    "thumbnail": "https://episodes.metahub.space/tt21908964/1/7/w780.jpg"
+   },
+   {
+    "id": "tt21908964:1:8",
+    "title": "Bae’s Revelations",
+    "season": 1,
+    "episode": 8,
+    "released": "2024-09-06T04:00:00.000Z",
+    "overview": "With her besties by her side, Bae takes on the men she wants to bring to justice, and her own shame, in a big televised spectacle. Is Bae ready to bring it on?",
+    "thumbnail": "https://episodes.metahub.space/tt21908964/1/8/w780.jpg"
+   },
+   {
+    "id": "tt21908964:2:1",
+    "title": "Episode 1",
+    "season": 2,
+    "episode": 1,
+    "released": "2026-12-17T04:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt21908964/2/1/w780.jpg"
+   },
+   {
+    "id": "tt21908964:2:2",
+    "title": "Episode 2",
+    "season": 2,
+    "episode": 2,
+    "released": "2026-12-17T04:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt21908964/2/2/w780.jpg"
+   },
+   {
+    "id": "tt21908964:2:3",
+    "title": "Episode 3",
+    "season": 2,
+    "episode": 3,
+    "released": "2026-12-17T04:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt21908964/2/3/w780.jpg"
+   },
+   {
+    "id": "tt21908964:2:4",
+    "title": "Episode 4",
+    "season": 2,
+    "episode": 4,
+    "released": "2026-12-17T04:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt21908964/2/4/w780.jpg"
+   },
+   {
+    "id": "tt21908964:2:5",
+    "title": "Episode 5",
+    "season": 2,
+    "episode": 5,
+    "released": "2026-12-17T04:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt21908964/2/5/w780.jpg"
+   },
+   {
+    "id": "tt21908964:2:6",
+    "title": "Episode 6",
+    "season": 2,
+    "episode": 6,
+    "released": "2026-12-17T04:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt21908964/2/6/w780.jpg"
+   },
+   {
+    "id": "tt21908964:2:7",
+    "title": "Episode 7",
+    "season": 2,
+    "episode": 7,
+    "released": "2026-12-17T04:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt21908964/2/7/w780.jpg"
+   },
+   {
+    "id": "tt21908964:2:8",
+    "title": "Episode 8",
+    "season": 2,
+    "episode": 8,
+    "released": "2026-12-17T04:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt21908964/2/8/w780.jpg"
+   }
+  ],
+  "posterOk": true
+ },
+ "movie|melcow pondicherry|2026": {
+  "imdbId": "tt41296534",
+  "poster": "https://live.metahub.space/poster/small/tt41296534/img",
+  "background": "https://live.metahub.space/background/medium/tt41296534/img",
+  "imdbRating": "8.2",
+  "genres": [
+   "Comedy",
+   "Thriller"
+  ],
+  "runtime": "117 min",
+  "description": "A group of friends from Keralam embark on a trip to Pondicherry, where a series of unexpected events unfolds.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|ayogya 2|2026": {
+  "imdbId": "tt34883341",
+  "poster": "https://live.metahub.space/poster/small/tt34883341/img",
+  "background": "https://live.metahub.space/background/medium/tt34883341/img",
+  "imdbRating": "7.2",
+  "genres": [
+   "Action",
+   "Drama",
+   "Romance"
+  ],
+  "runtime": "152 min",
+  "description": "Follows Siddhegowda as he navigates the challenges and responsibilities of public life after becoming a Gram Panchayat member.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|bandaa singh chaudhary|2026": {
+  "imdbId": null
  }
 }

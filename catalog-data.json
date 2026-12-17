@@ -1,7 +1,20 @@
 {
   "netflix": {
-    "listUpdated": "December 14, 2026",
+    "listUpdated": "December 15, 2026",
     "titles": [
+      {
+        "id": "ab:netflix:avvai-shanmughi-1996",
+        "name": "Avvai Shanmughi",
+        "type": "movie",
+        "year": "1996",
+        "language": "Tamil",
+        "seasonNote": null,
+        "platform": "Netflix",
+        "alertDate": null,
+        "releaseDate": null,
+        "listUpdated": "December 15, 2026",
+        "raw": "Avvai Shanmughi (1996/Tamil)"
+      },
       {
         "id": "ab:netflix:dnk-2026",
         "name": "DNK",
@@ -12,7 +25,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "DNK (2026/Telugu)"
       },
       {
@@ -25,7 +38,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "John Doe (2026/Tamil)"
       },
       {
@@ -38,7 +51,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Prahaar: The Untold Story of Ujjwal Nikam (2026)"
       },
       {
@@ -51,7 +64,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Bouma (2026/Malayalam)"
       },
       {
@@ -64,7 +77,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Boss (2006/Telugu)"
       },
       {
@@ -77,7 +90,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Eduruleni Manishi (2005/Telugu)"
       },
       {
@@ -90,7 +103,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Hello Brother (1994/Telugu)"
       },
       {
@@ -103,7 +116,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Krishnarjuna (2008/Telugu)"
       },
       {
@@ -116,7 +129,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Raju Gari Gadhi 2 (2017/Telugu)"
       },
       {
@@ -129,7 +142,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Chaalchitra: The Sacred Frame, Season 1 (2026)*"
       },
       {
@@ -142,7 +155,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Jo Bachay Hain Sang Samait Lo, aka \"All the Love Our Hearts Carry,\" Season 1 (2026/Urdu)"
       },
       {
@@ -155,7 +168,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "O Saathi Re, Season 1 (2026)*"
       },
       {
@@ -168,7 +181,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Scene (2026/Tamil)"
       },
       {
@@ -181,7 +194,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Alluda Majaka! (1995/Telugu)"
       },
       {
@@ -194,7 +207,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Gharana Mogudu (1992/Telugu)"
       },
       {
@@ -207,7 +220,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "The Adventures of Daadi & Jaaga, Season 1 (2026)*"
       },
       {
@@ -220,7 +233,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Bloodlines, Season 1 (2026)*"
       },
       {
@@ -233,7 +246,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "The Curse of Parnashavari, Season 1 (2023)*"
       },
       {
@@ -246,7 +259,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Melbourne Mates, Season 1 (2026/Telugu)"
       },
       {
@@ -259,7 +272,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Parineeta: A Love Story, Season 1 (2024)*"
       },
       {
@@ -272,7 +285,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Raat Abhi Baaki Hain, Season 1 (2026)*"
       },
       {
@@ -285,7 +298,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Shaadi Ka Siyappa, Season 1 (2025)*"
       },
       {
@@ -298,7 +311,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Ādarsha Kutumbam House No. 47 – AK47 (2026/Telugu)"
       },
       {
@@ -311,7 +324,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Drishyam: The Conclusion (2026)"
       },
       {
@@ -324,7 +337,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Hanuman Ansh (2026)"
       },
       {
@@ -337,7 +350,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Dhindora, Season 2 (2026)*"
       },
       {
@@ -350,7 +363,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Manglik, Season 1 (2026)"
       },
       {
@@ -363,7 +376,7 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "418 (2026/Telugu)"
       },
       {
@@ -376,131 +389,40 @@
         "platform": "Netflix",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 15, 2026",
         "raw": "Haiku (2026/Tamil)"
-      },
-      {
-        "id": "ab:netflix:daayra-2026",
-        "name": "Daayra",
-        "type": "movie",
-        "year": "2026",
-        "language": null,
-        "seasonNote": null,
-        "platform": "Netflix",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Daayra (2026)"
-      },
-      {
-        "id": "ab:netflix:ranabaali-2026",
-        "name": "Ranabaali",
-        "type": "movie",
-        "year": "2026",
-        "language": "Telugu",
-        "seasonNote": null,
-        "platform": "Netflix",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Ranabaali (2026/Telugu)"
-      },
-      {
-        "id": "ab:netflix:chhota-bheem-dragons-demons-and-ghosts-2026",
-        "name": "Chhota Bheem: Dragons, Demons and Ghosts",
-        "type": "series",
-        "year": "2026",
-        "language": null,
-        "seasonNote": "Season 1",
-        "platform": "Netflix",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Chhota Bheem: Dragons, Demons and Ghosts, Season 1 (2026)"
-      },
-      {
-        "id": "ab:netflix:chhota-bheem-karaak-the-dark-days-2026",
-        "name": "Chhota Bheem: Karaak & the Dark Days",
-        "type": "series",
-        "year": "2026",
-        "language": null,
-        "seasonNote": "Season 1",
-        "platform": "Netflix",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Chhota Bheem: Karaak & the Dark Days, Season 1 (2026)"
-      },
-      {
-        "id": "ab:netflix:chhota-bheem-kirmada-bhakshak-special-2026",
-        "name": "Chhota Bheem: Kirmada & Bhakshak Special",
-        "type": "series",
-        "year": "2026",
-        "language": null,
-        "seasonNote": "Season 1",
-        "platform": "Netflix",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Chhota Bheem: Kirmada & Bhakshak Special, Season 1 (2026)"
-      },
-      {
-        "id": "ab:netflix:chhota-bheem-mahashaitaan-marathon-2026",
-        "name": "Chhota Bheem: Mahashaitaan Marathon",
-        "type": "series",
-        "year": "2026",
-        "language": null,
-        "seasonNote": "Season 1",
-        "platform": "Netflix",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Chhota Bheem: Mahashaitaan Marathon, Season 1 (2026)"
-      },
-      {
-        "id": "ab:netflix:rock-on-2-2016",
-        "name": "Rock On 2",
-        "type": "movie",
-        "year": "2016",
-        "language": null,
-        "seasonNote": null,
-        "platform": "Netflix",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Rock On 2 (2016)"
-      },
-      {
-        "id": "ab:netflix:kauriburi-the-cursed-temple-2026",
-        "name": "Kauriburi: The Cursed Temple",
-        "type": "series",
-        "year": "2026",
-        "language": null,
-        "seasonNote": "Season 1",
-        "platform": "Netflix",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Kauriburi: The Cursed Temple, Season 1 (2026)"
-      },
-      {
-        "id": "ab:netflix:dilwali-diwali-2026",
-        "name": "Dilwali Diwali",
-        "type": "movie",
-        "year": "2026",
-        "language": null,
-        "seasonNote": null,
-        "platform": "Netflix",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Dilwali Diwali (2026)*"
       }
     ]
   },
   "prime": {
-    "listUpdated": "December 14, 2026",
+    "listUpdated": "December 17, 2026",
     "titles": [
+      {
+        "id": "ab:amazonprime:the-appakutty-2026",
+        "name": "The Appakutty",
+        "type": "movie",
+        "year": "2026",
+        "language": "Tamil",
+        "seasonNote": null,
+        "platform": "Amazon Prime",
+        "alertDate": null,
+        "releaseDate": null,
+        "listUpdated": "December 17, 2026",
+        "raw": "The Appakutty (2026/Tamil)"
+      },
+      {
+        "id": "ab:amazonprime:call-me-bae-2026",
+        "name": "Call Me Bae",
+        "type": "series",
+        "year": "2026",
+        "language": null,
+        "seasonNote": "Season 2",
+        "platform": "Amazon Prime",
+        "alertDate": null,
+        "releaseDate": null,
+        "listUpdated": "December 17, 2026",
+        "raw": "Call Me Bae, Season 2 (2026)"
+      },
       {
         "id": "ab:amazonprime:bhogi-2026",
         "name": "Bhogi",
@@ -511,7 +433,7 @@
         "platform": "Amazon Prime",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Bhogi (2026/Telugu)"
       },
       {
@@ -524,7 +446,7 @@
         "platform": "Amazon Prime",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Nayyi Navelli (2026)"
       },
       {
@@ -537,7 +459,7 @@
         "platform": "Amazon Prime",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Panchayat, Season 5 (2026)"
       },
       {
@@ -550,7 +472,7 @@
         "platform": "Amazon Prime",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Garividi Lakshmi (2026/Telugu)"
       },
       {
@@ -563,7 +485,7 @@
         "platform": "Amazon Prime",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "The Vvaan: Force of the Forest (2026)"
       },
       {
@@ -576,7 +498,7 @@
         "platform": "Amazon Prime",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "#Cult (2026/Telugu)"
       },
       {
@@ -589,7 +511,7 @@
         "platform": "Amazon Prime",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Premada Oorali (2026/Kannada)"
       },
       {
@@ -602,40 +524,27 @@
         "platform": "Amazon Prime",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Vibe (2026)"
-      },
-      {
-        "id": "ab:amazonprime:jailer-2-2026",
-        "name": "Jailer 2",
-        "type": "movie",
-        "year": "2026",
-        "language": "Tamil",
-        "seasonNote": null,
-        "platform": "Amazon Prime",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Jailer 2 (2026/Tamil)"
-      },
-      {
-        "id": "ab:amazonprime:comrade-kalyan-2026",
-        "name": "Comrade Kalyan",
-        "type": "movie",
-        "year": "2026",
-        "language": "Telugu",
-        "seasonNote": null,
-        "platform": "Amazon Prime",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Comrade Kalyan (2026/Telugu)"
       }
     ]
   },
   "hulu": {
-    "listUpdated": "December 14, 2026",
+    "listUpdated": "December 17, 2026",
     "titles": [
+      {
+        "id": "ab:hulu:melcow-pondicherry-2026",
+        "name": "Melcow Pondicherry",
+        "type": "movie",
+        "year": "2026",
+        "language": "Malayalam",
+        "seasonNote": null,
+        "platform": "Hulu",
+        "alertDate": null,
+        "releaseDate": null,
+        "listUpdated": "December 17, 2026",
+        "raw": "Melcow Pondicherry (2026/Malayalam)"
+      },
       {
         "id": "ab:hulu:itllu-arjuna-2026",
         "name": "Itllu Arjuna",
@@ -646,7 +555,7 @@
         "platform": "Hulu",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Itllu Arjuna (2026/Telugu)"
       },
       {
@@ -659,7 +568,7 @@
         "platform": "Hulu",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Band Baja Badhaai: The Big Fat Indian Weddings, Season 1 (2026/Hindi)"
       },
       {
@@ -672,7 +581,7 @@
         "platform": "Hulu",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Manasamangal, Season 1 (2026/Bengali)"
       },
       {
@@ -685,7 +594,7 @@
         "platform": "Hulu",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Praner Majhe Aye, Season 1 (2026/Bengali)"
       },
       {
@@ -698,7 +607,7 @@
         "platform": "Hulu",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Oh My Ghost (2022/Hindi)"
       },
       {
@@ -711,7 +620,7 @@
         "platform": "Hulu",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Cult (2026/Kannada)"
       },
       {
@@ -724,7 +633,7 @@
         "platform": "Hulu",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Dhai Chaal, Season 1 (2026/Hindi)*"
       },
       {
@@ -737,7 +646,7 @@
         "platform": "Hulu",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "The Narmada Story (2026/Hindi)"
       },
       {
@@ -750,27 +659,40 @@
         "platform": "Hulu",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Mr & Mrs Office, Season 1 (2026/Tamil)*"
-      },
-      {
-        "id": "ab:hulu:student-of-the-year-after-dark-2026",
-        "name": "Student of the Year: After Dark",
-        "type": "series",
-        "year": "2026",
-        "language": "Hindi",
-        "seasonNote": "Season 1",
-        "platform": "Hulu",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Student of the Year: After Dark, Season 1 (2026/Hindi)*"
       }
     ]
   },
   "zee5": {
-    "listUpdated": "December 14, 2026",
+    "listUpdated": "December 17, 2026",
     "titles": [
+      {
+        "id": "ab:zee5:ayogya-2-2026",
+        "name": "Ayogya 2",
+        "type": "movie",
+        "year": "2026",
+        "language": "Kannada",
+        "seasonNote": null,
+        "platform": "Zee5",
+        "alertDate": null,
+        "releaseDate": null,
+        "listUpdated": "December 17, 2026",
+        "raw": "Ayogya 2 (2026/Kannada)"
+      },
+      {
+        "id": "ab:zee5:bandaa-singh-chaudhary-2026",
+        "name": "Bandaa Singh Chaudhary",
+        "type": "movie",
+        "year": "2026",
+        "language": "Hindi",
+        "seasonNote": null,
+        "platform": "Zee5",
+        "alertDate": null,
+        "releaseDate": null,
+        "listUpdated": "December 17, 2026",
+        "raw": "Bandaa Singh Chaudhary (2026/Hindi)"
+      },
       {
         "id": "ab:zee5:dalimb-2026",
         "name": "Dalimb",
@@ -781,7 +703,7 @@
         "platform": "Zee5",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Dalimb (2026/Hindi)*"
       },
       {
@@ -794,7 +716,7 @@
         "platform": "Zee5",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Tandob (2026/Bengali)*"
       },
       {
@@ -807,7 +729,7 @@
         "platform": "Zee5",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Delhi 2021 (2026/Hindi)*"
       },
       {
@@ -820,7 +742,7 @@
         "platform": "Zee5",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Ghamela (2026/Hindi)"
       },
       {
@@ -833,7 +755,7 @@
         "platform": "Zee5",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Mrigaya 1.5 (2026/Bengali)*"
       },
       {
@@ -846,7 +768,7 @@
         "platform": "Zee5",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Blind Game (2026/Hindi)*"
       },
       {
@@ -859,7 +781,7 @@
         "platform": "Zee5",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Last Man in Tower (2026/Hindi)"
       },
       {
@@ -872,34 +794,8 @@
         "platform": "Zee5",
         "alertDate": null,
         "releaseDate": null,
-        "listUpdated": "December 14, 2026",
+        "listUpdated": "December 17, 2026",
         "raw": "Sumo Didi (2026/Hindi)*"
-      },
-      {
-        "id": "ab:zee5:jeet-ki-zid-2026",
-        "name": "Jeet Ki Zid",
-        "type": "movie",
-        "year": "2026",
-        "language": "Hindi",
-        "seasonNote": null,
-        "platform": "Zee5",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Jeet Ki Zid (2026/Hindi)"
-      },
-      {
-        "id": "ab:zee5:keu-bole-biplobi-keu-bole-dakat-2026",
-        "name": "Keu Bole Biplobi Keu Bole Dakat",
-        "type": "movie",
-        "year": "2026",
-        "language": "Bengali",
-        "seasonNote": null,
-        "platform": "Zee5",
-        "alertDate": null,
-        "releaseDate": null,
-        "listUpdated": "December 14, 2026",
-        "raw": "Keu Bole Biplobi Keu Bole Dakat (2026/Bengali)"
       }
     ]
   }

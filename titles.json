@@ -407,78 +407,111 @@
     "title": "Dr. Hassan, Season 1"
   },
   {
-    "title": "Bouma",
+    "alertDate": "2026-12-09",
     "platform": "Netflix",
-    "alertDate": "2026-12-09"
+    "title": "Bouma"
   },
   {
-    "title": "Pradhama Drishtiya Kuttakkar",
+    "alertDate": "2026-12-09",
     "platform": "JioHotstar (India)",
-    "alertDate": "2026-12-09"
+    "title": "Pradhama Drishtiya Kuttakkar"
   },
   {
-    "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+    "alertDate": "2026-12-10",
     "platform": "Netflix",
-    "alertDate": "2026-12-10"
+    "title": "Prahaar: The Untold Story of Ujjwal Nikam"
   },
   {
-    "title": "DNK",
+    "alertDate": "2026-12-10",
     "platform": "Netflix",
-    "alertDate": "2026-12-10"
+    "title": "DNK"
   },
   {
-    "title": "John Doe",
+    "alertDate": "2026-12-10",
     "platform": "Netflix",
-    "alertDate": "2026-12-10"
+    "title": "John Doe"
   },
   {
-    "title": "Band Baja Badhaai: The Big Fat Indian Weddings, Season 1",
+    "alertDate": "2026-12-10",
     "platform": "Hulu",
-    "alertDate": "2026-12-10"
+    "title": "Band Baja Badhaai: The Big Fat Indian Weddings, Season 1"
   },
   {
-    "title": "Campus Beats: Grand Finale",
+    "alertDate": "2026-12-10",
     "platform": "MX Player (India)",
-    "alertDate": "2026-12-10"
+    "title": "Campus Beats: Grand Finale"
   },
   {
-    "title": "Itllu Arjuna",
+    "alertDate": "2026-12-11",
     "platform": "Hulu",
-    "alertDate": "2026-12-11"
+    "title": "Itllu Arjuna"
   },
   {
-    "title": "Fall 2: Deadpoint",
+    "alertDate": "2026-12-11",
     "platform": "Lionsgate Play (India)",
-    "alertDate": "2026-12-11"
+    "title": "Fall 2: Deadpoint"
   },
   {
-    "title": "Courage",
-    "platform": "Amazon Prime",
     "alertDate": "2026-12-14",
-    "releaseDate": "2026-12-18"
-  },
-  {
-    "title": "Call Me Bae, Season 2",
     "platform": "Amazon Prime",
-    "alertDate": "2026-12-14",
-    "releaseDate": "2026-12-17"
+    "releaseDate": "2026-12-18",
+    "title": "Courage"
   },
   {
-    "title": "Chor Nikal Ke Bhaga 2",
+    "alertDate": "2026-12-14",
+    "platform": "Amazon Prime",
+    "releaseDate": "2026-12-17",
+    "title": "Call Me Bae, Season 2"
+  },
+  {
+    "alertDate": "2026-12-14",
     "platform": "Netflix",
-    "alertDate": "2026-12-14",
-    "releaseDate": "2026-12-17"
+    "releaseDate": "2026-12-17",
+    "title": "Chor Nikal Ke Bhaga 2"
   },
   {
-    "title": "Ramayana: Rise of a Legend",
+    "alertDate": "2026-12-14",
     "platform": "JioHotstar (India)",
-    "alertDate": "2026-12-14",
-    "releaseDate": "2026-12-17"
+    "releaseDate": "2026-12-17",
+    "title": "Ramayana: Rise of a Legend"
   },
   {
-    "title": "Chiranjeevi's Megaverse",
-    "platform": "Netflix",
     "alertDate": "2026-12-14",
-    "releaseDate": "2026-12-18"
+    "platform": "Netflix",
+    "releaseDate": "2026-12-18",
+    "title": "Chiranjeevi's Megaverse"
+  },
+  {
+    "alertDate": "2026-12-17",
+    "platform": "Zee5",
+    "title": "Bandaa Singh Chaudhary"
+  },
+  {
+    "alertDate": "2026-12-17",
+    "platform": "Hulu",
+    "title": "Melcow Pondicherry"
+  },
+  {
+    "alertDate": "2026-12-17",
+    "platform": "Amazon Prime",
+    "title": "OT-8 Mrityulok"
+  },
+  {
+    "alertDate": "2026-12-17",
+    "platform": "Netflix",
+    "releaseDate": "2026-12-18",
+    "title": "O.M: Operation Mole"
+  },
+  {
+    "alertDate": "2026-12-17",
+    "platform": "Netflix",
+    "releaseDate": "2026-12-18",
+    "title": "Aakasamlo Oka Tara"
+  },
+  {
+    "alertDate": "2026-12-17",
+    "platform": "Netflix",
+    "releaseDate": "2026-12-18",
+    "title": "Love, Scam aur Dhokha: The Suresh Chandrashekhar Story"
   }
 ]
