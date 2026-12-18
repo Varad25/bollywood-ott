@@ -10646,5 +10646,183 @@
  },
  "movie|bandaa singh chaudhary|2026": {
   "imdbId": null
+ },
+ "movie|love, scam aur dhokha: the sukesh chandrashekhar story|": {
+  "imdbId": "tt52595848",
+  "poster": "https://live.metahub.space/poster/small/tt52595848/img",
+  "background": "https://live.metahub.space/background/medium/tt52595848/img",
+  "imdbRating": null,
+  "genres": [
+   "Documentary",
+   "Crime"
+  ],
+  "runtime": null,
+  "description": "It delves into a fraud case allegedly worth 200 Indian rupees and the network of connections involving Bollywood celebrities and politics.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|udta teer|": {
+  "imdbId": "tt31806773",
+  "poster": "https://images.metahub.space/poster/small/tt31806773/img",
+  "background": "https://images.metahub.space/background/medium/tt31806773/img",
+  "imdbRating": null,
+  "genres": [
+   "Comedy"
+  ],
+  "runtime": "137 min",
+  "description": null,
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|pehla pyaar doosri baar|": {
+  "imdbId": "tt46065968",
+  "poster": "https://live.metahub.space/poster/small/tt46065968/img",
+  "background": "https://live.metahub.space/background/medium/tt46065968/img",
+  "imdbRating": "8.4",
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "runtime": "150 min",
+  "description": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
+  "videos": [],
+  "posterOk": true
+ },
+ "series|unaccustomed earth|": {
+  "imdbId": "tt36634761",
+  "poster": "https://live.metahub.space/poster/small/tt36634761/img",
+  "background": "https://live.metahub.space/background/medium/tt36634761/img",
+  "imdbRating": null,
+  "genres": [
+   "Drama"
+  ],
+  "runtime": null,
+  "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
+  "videos": [
+   {
+    "id": "tt36634761:1:1",
+    "title": "Episode 1",
+    "season": 1,
+    "episode": 1,
+    "released": "2026-12-17T00:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt36634761/1/1/w780.jpg"
+   }
+  ],
+  "posterOk": true
+ },
+ "movie|chor nikal ke bhaga 2|2026": {
+  "imdbId": "tt38354266",
+  "poster": "https://live.metahub.space/poster/small/tt38354266/img",
+  "background": "https://live.metahub.space/background/medium/tt38354266/img",
+  "imdbRating": null,
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "runtime": null,
+  "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|ene repeat|2026": {
+  "imdbId": "tt37501891",
+  "poster": "https://live.metahub.space/poster/small/tt37501891/img",
+  "background": "https://live.metahub.space/background/medium/tt37501891/img",
+  "imdbRating": "7.2",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "runtime": "155 min",
+  "description": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|love, scam aur dhokha: the suresh chandrashekhar story|2026": {
+  "imdbId": null
+ },
+ "movie|o.m: operation mole|2026": {
+  "imdbId": "tt34515768",
+  "poster": "https://live.metahub.space/poster/small/tt34515768/img",
+  "background": "https://live.metahub.space/background/medium/tt34515768/img",
+  "imdbRating": "8.7",
+  "genres": [
+   "Crime",
+   "Action",
+   "Thriller"
+  ],
+  "runtime": "178 min",
+  "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|udta teer|2026": {
+  "imdbId": "tt31806773",
+  "poster": "https://images.metahub.space/poster/small/tt31806773/img",
+  "background": "https://images.metahub.space/background/medium/tt31806773/img",
+  "imdbRating": null,
+  "genres": [
+   "Comedy"
+  ],
+  "runtime": "137 min",
+  "description": null,
+  "videos": [],
+  "posterOk": true
+ },
+ "series|unaccustomed earth|2026": {
+  "imdbId": "tt36634761",
+  "poster": "https://live.metahub.space/poster/small/tt36634761/img",
+  "background": "https://live.metahub.space/background/medium/tt36634761/img",
+  "imdbRating": null,
+  "genres": [
+   "Drama"
+  ],
+  "runtime": null,
+  "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
+  "videos": [
+   {
+    "id": "tt36634761:1:1",
+    "title": "Episode 1",
+    "season": 1,
+    "episode": 1,
+    "released": "2026-12-17T00:00:00.000Z",
+    "overview": null,
+    "thumbnail": "https://episodes.metahub.space/tt36634761/1/1/w780.jpg"
+   }
+  ],
+  "posterOk": true
+ },
+ "movie|mca: middle class abbayi|2017": {
+  "imdbId": "tt7516778",
+  "poster": "https://images.metahub.space/poster/small/tt7516778/img",
+  "background": "https://images.metahub.space/background/medium/tt7516778/img",
+  "imdbRating": "6.1",
+  "genres": [
+   "Action",
+   "Comedy"
+  ],
+  "runtime": "143 min",
+  "description": "A youngster tries to protect his sister-in-law, a transport official, from a dreaded goon who runs an illegal road transport business.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|ninnu kori|2017": {
+  "imdbId": "tt6996016",
+  "poster": "https://images.metahub.space/poster/small/tt6996016/img",
+  "background": "https://images.metahub.space/background/medium/tt6996016/img",
+  "imdbRating": "7.5",
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "runtime": "135 min",
+  "description": "Two lovers, Pallavi and Uma get separated by circumstances, but reconnect years later, when Pallavi is happily married to someone else.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|ye maya chesave|2010": {
+  "imdbId": null
  }
 }
