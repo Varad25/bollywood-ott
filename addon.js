@@ -235,6 +235,7 @@ const NON_INDIAN_TITLES = new Set([
   "my crazy feminist girlfriend",
   "insidious: out of the further",
   "oh my ghost",
+  "last meal", // Turkish film, Hindi-dubbed only (found in 2026-12-18 audit)
 ]);
 const isIndianTitle = (t) => {
   if (NON_INDIAN_TITLES.has(t.name.toLowerCase())) return false;

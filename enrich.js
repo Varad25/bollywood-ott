@@ -107,6 +107,19 @@ const DESCRIPTION_OVERRIDES = {
   tt22797990: "Aamir Ali, a quiet textile-shop owner in Kozhikode, sees his father framed in a gold-smuggling case and discovers his estranged grandfather was once a feared name in the gold trade. Forced into that world to clear his family, he builds an international smuggling empire and takes on the rivals who destroyed his home. Prithviraj Sukumaran and Mohanlal star.", // Khalifa
 };
 
+// Descriptions Cinemeta/IMDb currently gets wrong for the matched ID, so
+// the manual summary must replace (not just fill) the cached text.
+// Added 2026-12-18 after a full-catalog audit (the Courage fix prompted
+// checking every entry, not just the flagged ones).
+const FORCE_DESCRIPTION_OVERRIDES = {
+  // Dalimb (Zee5, Jitendra Kumar): poster and ID are right, but Cinemeta's
+  // meta text is for a 2012 documentary, "Sex in the Comix".
+  tt40415766: "Suraaj, a folk artist and widowed father, moves to a Mumbai high-rise with his young son Adi — who then vanishes inside the building. As Inspector Nimisha investigates, Suraaj's grief, guilt and the folklore he performs blur into the search, and every answer raises a darker question. Jitendra Kumar and Priya Bapat star in this Hindi psychological thriller.",
+  // Love, Scam aur Dhokha: IMDb text says "200 Indian rupees" — the
+  // alleged fraud was ₹200 crore.
+  tt52595848: "The story of Sukesh Chandrashekhar, the alleged conman accused of running a ₹200 crore extortion and impersonation racket — reportedly from inside Delhi's Tihar jail — with Bollywood names drawn into the investigation. From the team behind Curry & Cyanide.",
+};
+
 async function enrichOne(t) {
   const override = OVERRIDES[keyOf(t)];
   if (override) {
@@ -217,7 +230,10 @@ async function enrichOne(t) {
   let descOverridden = 0;
   for (const key of Object.keys(cache)) {
     const e = cache[key];
-    if (!e || !e.imdbId || e.description) continue;
+    if (!e || !e.imdbId) continue;
+    const forced = FORCE_DESCRIPTION_OVERRIDES[e.imdbId];
+    if (forced && e.description !== forced) { e.description = forced; descOverridden++; continue; }
+    if (e.description) continue;
     const manual = DESCRIPTION_OVERRIDES[e.imdbId];
     if (manual) { e.description = manual; descOverridden++; }
   }
