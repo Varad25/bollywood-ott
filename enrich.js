@@ -86,6 +86,25 @@ const OVERRIDES = {
   "series|the curse of parnashavari|2023": "tt29496725", // same, year variant
   "series|parineeta: a love story|": "tt33014566", // Cinemeta/IMDb list it as "Parineeta" (2024 hoichoi series)
   "series|parineeta: a love story|2024": "tt33014566", // same, year variant
+  "movie|courage|": "tt31465096", // 2025 Indo-American film (Sharib Hashmi); bare-name search matched a 2011 Polish film tt2062714
+};
+
+// Plot summaries for matched titles whose Cinemeta/IMDb entry has no
+// description yet (keyed by IMDb id). Applied only when the cached
+// description is empty, so a real IMDb description replaces these
+// automatically once one exists upstream. Added 2026-12-18 after
+// Udta Teer showed the "New on Netflix" fallback on the TV.
+const DESCRIPTION_OVERRIDES = {
+  tt31806773: "Bilal Ahmed, a Pakistani spy living in India as counter-terrorism officer Major Vikrant Thapar, loses his memory in an accident and wakes up believing he truly is the Indian officer he was impersonating. Now hunting his own sleeper network while his marriage strains, he has to work out which side he belongs to. Ayushmann Khurrana and Sara Ali Khan star in this spy comedy.", // Udta Teer
+  tt30768979: "Chittibabu, a debt-ridden bank employee whose family is drowning in problems, wins a ₹100 crore lottery and moves them into a gated-community villa before the money even arrives. The celebration draws a dacoit gang that targets wealthy families, and the ordinary-looking household has to fight for survival inside its own home. Venkatesh and Srinidhi Shetty star.", // Aadarsha Kutumbam House No: 47 - AK47
+  tt35682855: "Surya and Iyal, hotel-management graduates married against their families' wishes, sink their savings and loans into a heritage bungalow in a hill station to open a homestay. A powerful local figure who wants the property subjects them to intimidation and threats, until one violent night turns their dream home into a fight for survival. Ashok Selvan and Preity Mukhundhan star.", // Anbil Avan
+  tt32324552: "In 1870s Rayalaseema, warrior Ranabaali — said to be born for a purpose and to live only until he fulfils it — marries Jayamma as famine devastates the region. When British officials keep exporting grain to London while people starve, he rises in armed rebellion against the colonial administration. Vijay Deverakonda, Rashmika Mandanna and Arnold Vosloo star.", // Ranabaali
+  tt2137241: "Eight years after Magik's comeback, the band has drifted apart: Adi has exiled himself to Meghalaya, haunted by the failure of their music label and a young artist's death, while Joe and KD run a Mumbai club. A young programmer's recording, carried in by a sarod student, pulls the old friends back together with new members. Farhan Akhtar, Arjun Rampal, Shraddha Kapoor and Purab Kohli star.", // Rock On 2
+  tt32634611: "After a young woman is raped and murdered, DCP Raman Kumar's team arrests four suspects — who are then shot dead during a late-night crime reconstruction, officially in self-defence. As the public hails him a hero, vigilance officer DCP Ajooni Kohli investigates whether the encounter was staged, pitting due process against instant justice. Kareena Kapoor Khan and Prithviraj Sukumaran star in Meghna Gulzar's thriller.", // Daayra
+  tt34339725: "Set during the first season of the series: Kaleen Bhaiya needs election funds and expands the drug trade, sending Guddu and Bablu to strike a deal with Jaisalmer druglord Babban Yadav — who secretly plans to kill Kaleen and take Mirzapur's throne, while Beena plots her own betrayal at home. Pankaj Tripathi, Ali Fazal, Jitendra Kumar and Divyenndu return.", // Mirzapur: The Movie
+  tt34284946: "Dan John, a wealthy compulsive gambler deep in debt to a cricket-betting syndicate, loses his hand in a crash and receives a transplant. The new hand seems to have a will of its own — it belonged to a cricketer who died with unfinished business, and it drags Dan into settling the dead man's scores. Dulquer Salmaan and Antony Varghese star.", // I'm Game
+  tt38990864: "Kuttan, finally marrying Sharmila after years of waiting, is killed by masked intruders on his wedding night — then wakes up on the morning of the wedding day again. With a once-in-3,000-years comet over Kerala, he relives the day in a loop, trying to protect his bride and survive until sunrise. Sajin Gopu and Nikhila Vimal star in this time-loop comedy.", // Dhoomakethu
+  tt22797990: "Aamir Ali, a quiet textile-shop owner in Kozhikode, sees his father framed in a gold-smuggling case and discovers his estranged grandfather was once a feared name in the gold trade. Forced into that world to clear his family, he builds an international smuggling empire and takes on the rivals who destroyed his home. Prithviraj Sukumaran and Mohanlal star.", // Khalifa
 };
 
 async function enrichOne(t) {
@@ -193,8 +212,17 @@ async function enrichOne(t) {
     } catch (_) {}
     await sleep(60);
   }
-  if (descFilled) fs.writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 1));
-  console.log(`Description backfill: ${descFilled} descriptions added`);
+  // Manual plot summaries where Cinemeta still has none (see
+  // DESCRIPTION_OVERRIDES). Only fills empty descriptions.
+  let descOverridden = 0;
+  for (const key of Object.keys(cache)) {
+    const e = cache[key];
+    if (!e || !e.imdbId || e.description) continue;
+    const manual = DESCRIPTION_OVERRIDES[e.imdbId];
+    if (manual) { e.description = manual; descOverridden++; }
+  }
+  if (descFilled || descOverridden) fs.writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 1));
+  console.log(`Description backfill: ${descFilled} descriptions added, ${descOverridden} manual summaries applied`);
 
   // Poster liveness (user request, 2026-11-30): the catalog drops titles
   // whose poster doesn't actually load. Metahub 307-redirects missing
