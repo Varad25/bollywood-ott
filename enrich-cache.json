@@ -11055,5 +11055,22 @@
    }
   ],
   "posterOk": true
+ },
+ "movie|adhure hum adhure tum|": {
+  "imdbId": null,
+  "error": "HTTP 504"
+ },
+ "movie|love lottery|": {
+  "imdbId": "tt40039371",
+  "poster": "https://live.metahub.space/poster/small/tt40039371/img",
+  "background": "https://live.metahub.space/background/medium/tt40039371/img",
+  "imdbRating": "9.0",
+  "genres": [
+   "Thriller"
+  ],
+  "runtime": "123 min",
+  "description": "When a young woman, Bharani Verma, is found dead under mysterious circumstances, the police quickly arrest Kartik Saxena, making him the prime suspect in a seemingly open-and-shut murder case. But as the courtroom battle begins, every testimony uncovers new questions instead of answers. Hidden relationships, conflicting statements, and buried secrets gradually transform a simple murder trial into a gripping mystery where nothing is as it appears. Beyond the suspense, the film also explores a thought-provoking question: Have marriage and legal battles become a silent punishment for some innocent men, or is the truth far more complex than it seems? With every hearing, the truth becomes more elusive, and just when the verdict seems certain, an unexpected twist changes the entire direction of the case. A taut courtroom suspense thriller that keeps the audience guessing until the very last moment.",
+  "videos": [],
+  "posterOk": true
  }
 }
