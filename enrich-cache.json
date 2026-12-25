@@ -11087,5 +11087,47 @@
   "description": "Raghu, a man caught up with a deep hold of grief comes across Anjali, who is spinning everything in her capacity to win him over. The love you gave away always comes back they say. In one way or other. Sometimes from a different human. This is a story of love coming back into the life of someone who doesn’t want to take it. A tale of second chances.. happy healing and bitter sweet closures.",
   "videos": [],
   "posterOk": true
+ },
+ "movie|doosra|": {
+  "imdbId": "tt9123066",
+  "poster": "https://live.metahub.space/poster/small/tt9123066/img",
+  "background": "https://live.metahub.space/background/medium/tt9123066/img",
+  "imdbRating": "8.2",
+  "genres": [
+   "Drama"
+  ],
+  "runtime": "78 min",
+  "description": "The 2002 NatWest Final was more than a cricketing victory for India. It was a moment when a nation found its voice, and a young girl found the courage to speak her truth.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|haiwaan|": {
+  "imdbId": "tt32378175",
+  "poster": "https://live.metahub.space/poster/small/tt32378175/img",
+  "background": "https://live.metahub.space/background/medium/tt32378175/img",
+  "imdbRating": "4.3",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "runtime": "164 min",
+  "description": "A retired judge faces difficulty keeping his daughter safe from a convict he imprisoned. Later, when he gets murdered, a man with visual impairment who was loyal to him tries to defend his daughter.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|vrushakarma|": {
+  "imdbId": "tt28666886",
+  "poster": "https://live.metahub.space/poster/small/tt28666886/img",
+  "background": "https://live.metahub.space/background/medium/tt28666886/img",
+  "imdbRating": "6.4",
+  "genres": [
+   "Mystery",
+   "Thriller",
+   "Adventure"
+  ],
+  "runtime": "174 min",
+  "description": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+  "videos": [],
+  "posterOk": true
  }
 }
