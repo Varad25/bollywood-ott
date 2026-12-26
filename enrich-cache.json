@@ -8305,7 +8305,7 @@
   ],
   "runtime": null,
   "videos": [],
-  "posterOk": true,
+  "posterOk": false,
   "description": "The second wave of the deadly coronavirus pandemic is raging in the Delhi NCR region. In the midst of this horror, the lives of disparate individuals intertwine, revealing the intricate web of humanity's struggle and strength."
  },
  "series|mahabharat: ek dharmayudh|": {
@@ -11127,6 +11127,19 @@
   ],
   "runtime": "174 min",
   "description": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|nakhrewaalii|": {
+  "imdbId": "tt27811608",
+  "poster": "https://live.metahub.space/poster/small/tt27811608/img",
+  "background": "https://live.metahub.space/background/medium/tt27811608/img",
+  "imdbRating": "5.8",
+  "genres": [
+   "Romance"
+  ],
+  "runtime": "129 min",
+  "description": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
   "videos": [],
   "posterOk": true
  }
