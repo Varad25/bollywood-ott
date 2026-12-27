@@ -569,5 +569,60 @@
     "title": "Nakhrewaalii",
     "platform": "Netflix",
     "alertDate": "2026-12-26"
+  },
+  {
+    "title": "Hail Mary",
+    "platform": "Netflix",
+    "alertDate": "2026-12-24"
+  },
+  {
+    "alertDate": "2026-11-26",
+    "platform": "Amazon Prime",
+    "title": "Garividi Lakshmi"
+  },
+  {
+    "alertDate": "2026-11-30",
+    "platform": "Netflix",
+    "title": "Melbourne Mates, Season 1"
+  },
+  {
+    "alertDate": "2026-11-30",
+    "platform": "JioHotstar (India)",
+    "title": "Cult"
+  },
+  {
+    "alertDate": "2026-12-11",
+    "platform": "SonyLIV",
+    "title": "Aaram"
+  },
+  {
+    "alertDate": "2026-12-11",
+    "platform": "Amazon Prime",
+    "title": "Bhogi"
+  },
+  {
+    "alertDate": "2026-12-17",
+    "platform": "Netflix",
+    "title": "ENE Repeat"
+  },
+  {
+    "alertDate": "2026-12-22",
+    "platform": "JioHotstar (India)",
+    "title": "Police Police, Season 2"
+  },
+  {
+    "alertDate": "2026-12-25",
+    "platform": "Netflix",
+    "title": "Cosmic Samson"
+  },
+  {
+    "alertDate": "2026-12-25",
+    "platform": "Amazon Prime",
+    "title": "Lambodhara 2.0"
+  },
+  {
+    "alertDate": "2026-12-25",
+    "platform": "JioHotstar (India)",
+    "title": "Vishakha, Season 1"
   }
 ]

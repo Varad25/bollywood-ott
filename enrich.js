@@ -86,6 +86,7 @@ const OVERRIDES = {
   "series|the curse of parnashavari|2023": "tt29496725", // same, year variant
   "series|parineeta: a love story|": "tt33014566", // Cinemeta/IMDb list it as "Parineeta" (2024 hoichoi series)
   "series|parineeta: a love story|2024": "tt33014566", // same, year variant
+  "movie|cult|": "tt33334281", // Kannada Cult (Zaid Khan/Rachita Ram, JioHotstar Nov 30 Hindi-dubbed); bare-name search matched Telugu #Cult tt36915004
   "movie|courage|": "tt31465096", // 2025 Indo-American film (Sharib Hashmi); bare-name search matched a 2011 Polish film tt2062714
 };
 
@@ -95,6 +96,8 @@ const OVERRIDES = {
 // automatically once one exists upstream. Added 2026-12-18 after
 // Udta Teer showed the "New on Netflix" fallback on the TV.
 const DESCRIPTION_OVERRIDES = {
+  tt39139918: "Samson Joseph, an aspiring screenwriter working part-time as a pizza delivery agent, has his ordinary life upended when mysterious powers thrust him into a fantasy adventure. Sandeep Pradeep, Mukesh and Miya George star in this Malayalam superhero film, streaming in Hindi dub too.", // Cosmic Samson
+  tt44090225: "Madhu, a school bus driver in Kochi about to marry Annie and build a quiet life with her and her young daughter, has his past dragged back when police reopen a 23-year-old missing-girl cold case that points at him. Kunchacko Boban, Suraj Venjaramoodu and Anu Sithara star in this Malayalam crime mystery, streaming in Hindi dub too.", // Hail Mary
   tt31806773: "Bilal Ahmed, a Pakistani spy living in India as counter-terrorism officer Major Vikrant Thapar, loses his memory in an accident and wakes up believing he truly is the Indian officer he was impersonating. Now hunting his own sleeper network while his marriage strains, he has to work out which side he belongs to. Ayushmann Khurrana and Sara Ali Khan star in this spy comedy.", // Udta Teer
   tt30768979: "Chittibabu, a debt-ridden bank employee whose family is drowning in problems, wins a ₹100 crore lottery and moves them into a gated-community villa before the money even arrives. The celebration draws a dacoit gang that targets wealthy families, and the ordinary-looking household has to fight for survival inside its own home. Venkatesh and Srinidhi Shetty star.", // Aadarsha Kutumbam House No: 47 - AK47
   tt35682855: "Surya and Iyal, hotel-management graduates married against their families' wishes, sink their savings and loans into a heritage bungalow in a hill station to open a homestay. A powerful local figure who wants the property subjects them to intimidation and threats, until one violent night turns their dream home into a fight for survival. Ashok Selvan and Preity Mukhundhan star.", // Anbil Avan
