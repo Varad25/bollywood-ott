@@ -8305,7 +8305,7 @@
   ],
   "runtime": null,
   "videos": [],
-  "posterOk": false,
+  "posterOk": true,
   "description": "The second wave of the deadly coronavirus pandemic is raging in the Delhi NCR region. In the midst of this horror, the lives of disparate individuals intertwine, revealing the intricate web of humanity's struggle and strength."
  },
  "series|mahabharat: ek dharmayudh|": {
@@ -8354,7 +8354,7 @@
   ],
   "runtime": null,
   "videos": [],
-  "posterOk": true,
+  "posterOk": false,
   "description": "The second wave of the deadly coronavirus pandemic is raging in the Delhi NCR region. In the midst of this horror, the lives of disparate individuals intertwine, revealing the intricate web of humanity's struggle and strength."
  },
  "movie|aadarsha kutumbam house no: 47 - ak47|": {
@@ -12292,6 +12292,34 @@
     "thumbnail": "https://episodes.metahub.space/tt39216427/1/1/w780.jpg"
    }
   ],
-  "posterOk": false
+  "posterOk": true
+ },
+ "movie|phule|": {
+  "imdbId": "tt21108804",
+  "poster": "https://live.metahub.space/poster/small/tt21108804/img",
+  "background": "https://live.metahub.space/background/medium/tt21108804/img",
+  "imdbRating": "8.0",
+  "genres": [
+   "History",
+   "Drama"
+  ],
+  "runtime": "125 min",
+  "description": "A biopic on Jyotiba and Savitribai Phule, considered to be a pioneering couple in India’s societal history. They are often credited for underlining the importance of the girls’ education and self-dependence.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|so long valley|": {
+  "imdbId": "tt37403476",
+  "poster": "https://live.metahub.space/poster/small/tt37403476/img",
+  "background": "https://live.metahub.space/background/medium/tt37403476/img",
+  "imdbRating": "7.0",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "runtime": "124 min",
+  "description": "A missing woman's sister seeks help at Manali police. As authorities investigate her disappearance between Shimla and Manali, a taxi driver becomes suspect. The case reveals shocking twists about victim's role and hidden puppeteers.",
+  "videos": [],
+  "posterOk": true
  }
 }

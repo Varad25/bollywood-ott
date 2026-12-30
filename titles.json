@@ -624,5 +624,15 @@
     "alertDate": "2026-12-25",
     "platform": "JioHotstar (India)",
     "title": "Vishakha, Season 1"
+  },
+  {
+    "title": "Phule",
+    "platform": "Amazon Prime",
+    "alertDate": "2026-12-30"
+  },
+  {
+    "title": "So Long Valley",
+    "platform": "Amazon Prime",
+    "alertDate": "2026-12-30"
   }
 ]
