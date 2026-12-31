@@ -634,5 +634,15 @@
     "title": "So Long Valley",
     "platform": "Amazon Prime",
     "alertDate": "2026-12-30"
+  },
+  {
+    "title": "Alias Rukmini",
+    "platform": "Netflix",
+    "alertDate": "2026-12-31"
+  },
+  {
+    "title": "Modern Missamma",
+    "platform": "JioHotstar (India)",
+    "alertDate": "2026-12-31"
   }
 ]

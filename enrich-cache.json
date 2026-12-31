@@ -8305,7 +8305,7 @@
   ],
   "runtime": null,
   "videos": [],
-  "posterOk": true,
+  "posterOk": false,
   "description": "The second wave of the deadly coronavirus pandemic is raging in the Delhi NCR region. In the midst of this horror, the lives of disparate individuals intertwine, revealing the intricate web of humanity's struggle and strength."
  },
  "series|mahabharat: ek dharmayudh|": {
@@ -12319,6 +12319,35 @@
   ],
   "runtime": "124 min",
   "description": "A missing woman's sister seeks help at Manali police. As authorities investigate her disappearance between Shimla and Manali, a taxi driver becomes suspect. The case reveals shocking twists about victim's role and hidden puppeteers.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|alias rukmini|": {
+  "imdbId": "tt43731538",
+  "poster": "https://live.metahub.space/poster/small/tt43731538/img",
+  "background": "https://live.metahub.space/background/medium/tt43731538/img",
+  "imdbRating": "9.1",
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "runtime": "140 min",
+  "description": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
+  "videos": [],
+  "posterOk": true
+ },
+ "movie|modern missamma|": {
+  "imdbId": "tt52803314",
+  "poster": "https://live.metahub.space/poster/small/tt52803314/img",
+  "background": "https://live.metahub.space/background/medium/tt52803314/img",
+  "imdbRating": "9.2",
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "runtime": "122 min",
+  "description": "Gowtham, a site engineer who is ready to settle down, meets Viha, a young woman who wants nothing to do with marriage. As he digs into the reason behind her stand, their clash of views turns into a playful romantic tug-of-war.",
   "videos": [],
   "posterOk": true
  }
