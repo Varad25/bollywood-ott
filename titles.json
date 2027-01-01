@@ -644,5 +644,21 @@
     "title": "Modern Missamma",
     "platform": "JioHotstar (India)",
     "alertDate": "2026-12-31"
+  },
+  {
+    "title": "Hello Kadhal",
+    "platform": "Zee5",
+    "alertDate": "2027-01-01"
+  },
+  {
+    "title": "Mayan: Chapter 1",
+    "platform": "JioHotstar (India)",
+    "alertDate": "2027-01-01"
+  },
+  {
+    "title": "Indian Idol, Season 17",
+    "platform": "SonyLIV (India)",
+    "alertDate": "2027-01-01",
+    "releaseDate": "2027-01-02"
   }
 ]
